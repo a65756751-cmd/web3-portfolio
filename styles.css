@@ -3908,3 +3908,9 @@ main {
 .case-frame{aspect-ratio:16/9!important;border-radius:14px;overflow:hidden;transform:none!important}
 .case-frame img{width:100%;height:100%;object-fit:cover;transform:none!important}
 @media(max-width:767px){.cases-grid{grid-template-columns:1fr}}
+
+/* 精選專案與AI影音完全相同圓角卡片 */
+.case-card{padding:0;gap:0;border-radius:20px}
+.case-card-top{padding:16px 20px 0}
+.case-frame{border-radius:0;margin-top:12px}
+.case-meta{padding:20px 22px 22px}
