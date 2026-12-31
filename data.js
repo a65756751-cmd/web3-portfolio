@@ -865,7 +865,7 @@ window.PORTFOLIO_DATA = {
         "id": "pixel-survivor",
         "category": "ai",
         "images": [
-                "assets/works/pixel-survivor-1.webp?v=20261231"
+                "assets/works/pixel-survivor-1.webp?v=20261231b"
         ],
         "layout": {
                 "colStart": 1,
