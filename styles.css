@@ -1908,6 +1908,9 @@ main {
 .exp-plus {
   width: 34px;
   height: 34px;
+  line-height: 1;
+  padding-bottom: 3px;
+  box-sizing: border-box;
   border-radius: 50%;
   display: inline-flex;
   align-items: center;
