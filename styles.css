@@ -3914,3 +3914,13 @@ main {
 .case-card-top{padding:16px 20px 0}
 .case-frame{border-radius:0;margin-top:12px}
 .case-meta{padding:20px 22px 22px}
+
+/* 桌機左右流體光暈，手機關閉 */
+@media(min-width:1024px){
+ body::before,body::after{content:'';position:fixed;top:-20vh;width:34vw;height:140vh;pointer-events:none;z-index:0;filter:blur(70px);opacity:.5;will-change:transform}
+ body::before{left:-16vw;background:radial-gradient(ellipse at 50% 30%,rgba(255,102,36,.34),rgba(255,60,0,.12) 45%,transparent 70%);animation:fluidLeft 14s ease-in-out infinite alternate}
+ body::after{right:-16vw;background:radial-gradient(ellipse at 50% 70%,rgba(255,140,60,.28),rgba(180,40,0,.10) 45%,transparent 70%);animation:fluidRight 17s ease-in-out infinite alternate}
+ @keyframes fluidLeft{from{transform:translate3d(0,-4vh,0) rotate(-4deg) scale(1)}to{transform:translate3d(4vw,7vh,0) rotate(5deg) scale(1.12)}}
+ @keyframes fluidRight{from{transform:translate3d(0,6vh,0) rotate(4deg) scale(1.08)}to{transform:translate3d(-4vw,-5vh,0) rotate(-5deg) scale(1)}}
+}
+@media(max-width:1023px),(prefers-reduced-motion:reduce){body::before,body::after{display:none}}
