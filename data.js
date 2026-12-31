@@ -799,6 +799,128 @@ window.PORTFOLIO_DATA = {
     ],
     "lastUpdated": "2026-12-31",
     "works": [
+{
+        "dbId": 100,
+        "id": "bio-shadow",
+        "category": "ai",
+        "images": [
+                "assets/works/ai-voice-1.webp"
+        ],
+        "layout": {
+                "colStart": 1,
+                "colEnd": 8,
+                "ratio": "16 / 10",
+                "shift": 0
+        },
+        "accent": [
+                "#ff5a1f",
+                "#ffb366"
+        ],
+        "link": "https://scintillating-basbousa-d32958.netlify.app/",
+        "zh": {
+                "catLabel": "AI 遊戲作品",
+                "client": "BIO-SHADOW · WEB GAME",
+                "title": "BIO-SHADOW 絕命古堡 — 低面數第三人稱生存恐怖遊戲",
+                "summary": "AI 打造的瀏覽器生存恐怖遊戲：1998年深夜受困古堡與地下實驗室，有限彈藥、綠草藥與手電筒，探索、戰鬥、解開三枚紋章逃出。WASD移動、滑鼠瞄準射擊，點下方連結直接遊玩。",
+                "tags": [
+                        "AI 遊戲",
+                        "生存恐怖",
+                        "第三人稱",
+                        "可直接遊玩"
+                ],
+                "challenge": "在瀏覽器重現經典生存恐怖的資源管理與壓迫感。",
+                "solution": "低面數3D場景、肩後瞄準與固定視角切換、道具欄與檔案探索。",
+                "deliverables": [
+                        "可直接遊玩的網頁遊戲",
+                        "標準／惡夢雙模式",
+                        "射擊、治療、拾取與解謎系統"
+                ],
+                "impact": "驗證 AI Agent 完成完整3D遊戲體驗的交付能力。"
+        },
+        "en": {
+                "catLabel": "AI Game",
+                "client": "BIO-SHADOW · WEB GAME",
+                "title": "BIO-SHADOW — Low-Poly Third-Person Survival Horror",
+                "summary": "AI-built browser survival horror: trapped in a castle and lab in 1998, limited ammo, herbs and flashlight, explore, fight and escape. Click below to play.",
+                "tags": [
+                        "AI Game",
+                        "Survival Horror",
+                        "Third-Person",
+                        "Playable"
+                ],
+                "challenge": "Recreate classic survival horror resource pressure in browser.",
+                "solution": "Low-poly 3D, over-shoulder aim, fixed camera toggle, inventory and files.",
+                "deliverables": [
+                        "Playable web game",
+                        "Standard/Nightmare modes",
+                        "Shooting, healing, looting, puzzles"
+                ],
+                "impact": "Shows AI Agent delivery of a complete 3D game."
+        },
+        "sortOrder": 0,
+        "isPublished": true
+},
+{
+        "dbId": 99,
+        "id": "pixel-survivor",
+        "category": "ai",
+        "images": [
+                "assets/works/ai-ebook-1.webp"
+        ],
+        "layout": {
+                "colStart": 1,
+                "colEnd": 8,
+                "ratio": "16 / 10",
+                "shift": 0
+        },
+        "accent": [
+                "#ff5a1f",
+                "#ffb366"
+        ],
+        "link": "https://a65756751-cmd.github.io/pixel-survivor/",
+        "zh": {
+                "catLabel": "AI 遊戲作品",
+                "client": "PIXEL SURVIVOR · WEB GAME",
+                "title": "暗夜點陣倖存者 — AI 打造的像素生存遊戲",
+                "summary": "以 AI Agent 工作流打造的網頁像素生存遊戲：WASD／方向鍵移動、滑鼠與觸控搖桿操作、自動攻擊，冰／火／風技能與寶箱探索。點下方連結即可直接遊玩。",
+                "tags": [
+                        "AI 遊戲",
+                        "HTML5",
+                        "像素風",
+                        "可直接遊玩"
+                ],
+                "challenge": "在瀏覽器中重現倖存者類遊戲的爽快感，同時支援桌機與手機操作。",
+                "solution": "純前端遊戲迴圈、技能系統與寶箱導引，部署於 GitHub Pages 免安裝即玩。",
+                "deliverables": [
+                        "可直接遊玩的網頁遊戲",
+                        "鍵盤／滑鼠／觸控搖桿操作",
+                        "冰火風技能與寶箱系統"
+                ],
+                "impact": "驗證 AI Agent 從遊戲設計、程式到部署的完整交付。"
+        },
+        "en": {
+                "catLabel": "AI Game",
+                "client": "PIXEL SURVIVOR · WEB GAME",
+                "title": "Pixel Survivor — AI-Built Pixel Survival Game",
+                "summary": "A browser pixel survival game built with AI Agent workflows: WASD/arrows, mouse and touch joystick, auto-attack, ice/fire/wind skills and chests. Click below to play.",
+                "tags": [
+                        "AI Game",
+                        "HTML5",
+                        "Pixel Art",
+                        "Playable"
+                ],
+                "challenge": "Recreate survivor-game fun in the browser for desktop and mobile.",
+                "solution": "Pure front-end game loop, skill system and chest guidance, deployed on GitHub Pages.",
+                "deliverables": [
+                        "Playable web game",
+                        "Keyboard/mouse/touch controls",
+                        "Ice/fire/wind skills and chests"
+                ],
+                "impact": "Shows end-to-end AI Agent delivery from game design to deployment."
+        },
+        "sortOrder": 0,
+        "isPublished": true
+},
         {
             "dbId": 9,
             "id": "ai-ebook",

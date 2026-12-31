@@ -609,7 +609,7 @@
         <div class="case-meta">
           <h3 class="case-title">${d.title}</h3>
           <p class="case-caption">${d.summary}</p>
-          <div class="case-tags">${tagsHtml}</div>
+          <div class="case-tags">${tagsHtml}</div>${work.link?`<a class="glass-pill compact" href="${work.link}" target="_blank" rel="noopener" style="display:inline-flex;margin-top:14px">▶ 點擊遊玩</a>`:``}
         </div>
       `;
 
