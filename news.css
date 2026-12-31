@@ -976,3 +976,5 @@ a { color: inherit; text-decoration: none; }
   .faq-hub-a { padding: 14px 16px 18px; font-size: 14.5px; }
   .faq-cta-banner { padding: 22px; }
 }
+
+.faq-hub-plus{display:grid!important;place-items:center!important;padding:0!important;line-height:1!important;text-align:center;transform-origin:center center}
