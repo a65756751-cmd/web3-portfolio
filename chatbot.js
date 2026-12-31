@@ -500,6 +500,12 @@
           isOffTopic: !!data.isOffTopic,
           sources: data.sources || []
         });
+        if (!isDisconnected && /作品|專案|案例|影音|影片|portfolio|work/i.test(text)) {
+          const row=document.createElement('div'); row.className='ai-msg-row assistant';
+          const btn=document.createElement('button'); btn.type='button'; btn.className='ai-msg-jump-btn'; btn.textContent='👉 前往精選作品區塊';
+          btn.addEventListener('click',()=>{ togglePanel(false); const el=document.getElementById('work'); if(el){ el.scrollIntoView({behavior:'smooth',block:'start'}); } else { window.location.href=ROOT+'index.html#work'; } });
+          row.appendChild(btn); msgsEl.appendChild(row); msgsEl.scrollTop=msgsEl.scrollHeight;
+        }
       }
     } catch (err) {
       appendMessage('system', '抱歉，目前連線稍忙，請稍後再試或直接來信 a65756751@yahoo.com.tw。');

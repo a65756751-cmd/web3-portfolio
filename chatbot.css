@@ -2,6 +2,7 @@
    CUTE RAGDOLL CAT AI CUSTOMER SERVICE WIDGET (ALL PAGES BOTTOM-RIGHT)
    Unified Pitch-Black Obsidian x Fiery-Orange (#ff5a1f) Theme
    ========================================================================== */
+.ai-bot-root, .ai-bot-root * { box-sizing: border-box; }
 .ai-bot-root {
   position: fixed;
   right: 24px;
@@ -411,7 +412,8 @@
 }
 
 @media (max-width: 767px) {
-  .ai-bot-root {
+  .ai-bot-root, .ai-bot-root * { box-sizing: border-box; }
+.ai-bot-root {
     right: 14px;
     bottom: 14px;
   }
@@ -433,8 +435,13 @@
   .ai-bot-panel {
     right: 0;
     bottom: 70px;
-    width: calc(100vw - 24px);
+    width: min(390px, calc(100dvw - 28px));
+    max-width: calc(100dvw - 28px);
     height: min(70svh, 510px);
     border-radius: 18px;
   }
 }
+
+.ai-msg-jump-btn{display:inline-flex;margin-top:6px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,118,56,.6);background:rgba(255,90,31,.16);color:#ffd5bd;font-size:12.5px;font-weight:700;cursor:pointer}
+.ai-msg-jump-btn:hover{background:rgba(255,90,31,.32);color:#fff}
+@media (max-width:767px){.ai-bot-panel{right:-2px}.ai-bot-messages{overflow-x:hidden}.ai-msg-bubble{max-width:100%;overflow-wrap:anywhere}.ai-bot-head,.ai-bot-form,.ai-bot-foot-note{max-width:100%}}
