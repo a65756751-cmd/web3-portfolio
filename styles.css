@@ -3927,3 +3927,14 @@ main {
 
 
 
+
+/* APHELION-inspired redesign: mission-control HUD, aerospace orange */
+:root{--accent-orange:#FC6422}
+body{background:#050505}
+h1,h2{letter-spacing:-.04em;text-transform:uppercase;font-weight:900}
+section{border-top:1px solid rgba(255,255,255,.14);position:relative}
+section::before{content:attr(id);position:absolute;top:18px;left:24px;font-family:monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#FC6422}
+.case-card,.video-card{border-radius:6px;background:rgba(255,255,255,.025);border-color:rgba(255,255,255,.16)}
+.case-card:hover,.video-card:hover{border-color:#FC6422;box-shadow:0 0 0 1px rgba(252,100,34,.35),0 24px 60px rgba(0,0,0,.7)}
+button,.glass-pill{border-radius:999px}
+a:hover{color:#FC6422}
