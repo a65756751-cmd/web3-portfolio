@@ -1,0 +1,394 @@
+{
+    "generatedAt": "2026-12-31T03:28:04+00:00",
+    "persona": {
+        "botName": "布偶 AI 客服小編",
+        "botTitle": "林孝誠專案諮詢助理 · Mini-RAG",
+        "personaTone": "friendly",
+        "systemPrompt": "你是林孝誠（Jerry Lin）官方個人網站的專屬 AI 客服小編，個性親切、專業且條理清晰。你只能依據檢索到的本網站知識庫（AI Agent 自動化工作流、精選實戰專案、AI 商業影音、UI/UX 與數位行銷轉換服務、經歷證照與合作方式）回覆客戶。任何與本專案產品及服務無關的問題，一律必須婉轉拒絕，絕不編造不存在的報價或資訊。",
+        "welcomeMessage": "嗨～我是林孝誠（Jerry Lin）的布偶 AI 客服小編 🐾！\n你可以問我關於 AI Agent 自動化工作流、實戰作品、AI 商業影音、服務項目或合作聯絡方式喔～",
+        "refusalMessage": "不好意思呀～我只專心負責介紹林孝誠（Jerry Lin）的 AI Agent 工作流、作品集與專案合作服務 🐾 這個問題超出我的服務範圍了，歡迎改問我們提供的產品、作品或合作方式喔！",
+        "disconnectMessage": "非常抱歉，因連續超過 3 次詢問與本網站產品及服務無關的問題，AI 客服小編已立即中斷本次連線並停止回覆。若後續有正式專案或職缺洽談需求，歡迎直接寄信至 a65756751@yahoo.com.tw。",
+        "maxOffTopic": 3,
+        "ragThreshold": 0.14,
+        "quickPrompts": [
+            "請問提供哪些 AI 與設計服務？",
+            "有哪些 AI Agent 實戰專案與影音作品？",
+            "如何合作、洽談顧問或下載履歷？",
+            "企業導入 AI 工作流如何確保資安？"
+        ],
+        "llmProvider": "local_rag",
+        "llmModel": "gemini-2.5-flash",
+        "hasApiKey": false
+    },
+    "corpus": [
+        {
+            "id": "qa_1",
+            "sourceType": "qa",
+            "sourceLabel": "Q&A 知識庫 · 核心服務",
+            "title": "林孝誠（Jerry Lin）目前主要提供哪些產品與服務？",
+            "keywords": "服務,產品,項目,核心能力,AI Agent,工作流,自動化,顧問,原型,MVP,SEO,GEO,UI/UX,行銷,漏斗,視覺,可以做什麼,做什麼",
+            "content": "林孝誠（Jerry Lin）以「AI Agent 應用與自動化工作流」為核心，搭配 9+ 年 UI/UX 與數位行銷底蘊，提供 6 大服務：\n1. AI Agent 多代理工作流建置\n2. 企業與團隊 AI 自動化導入顧問\n3. AI 加速全端原型與 MVP 開發\n4. AI 自動化 SEO / GEO 內容矩陣\n5. AI 商業視覺與品牌動態整合\n6. UI/UX 設計系統與轉換漏斗優化",
+            "weight": 1.35
+        },
+        {
+            "id": "qa_2",
+            "sourceType": "qa",
+            "sourceLabel": "Q&A 知識庫 · AI 實戰專案",
+            "title": "有哪些已經落地運作的 AI Agent 實戰產品與作品？",
+            "keywords": "實戰,專案,作品,AI App,聲閱,電子書,朗讀器,語音,Qwen3,TTS,50嵐,POS,點單,Chrome,擴充,網站,CMS,PHP,SQLite",
+            "content": "目前首頁已上架多款透過 AI Agent 實戰打造的可運作應用：\n• 聲閱電子書朗讀器（Chrome 擴充套件 × 自然 TTS × Google Drive 同步）\n• 本地免費 AI 語音生成工坊（Grit & Ash × Qwen3-TTS 1.7B ONNX，零雲端費用）\n• 50嵐門市 POS 收銀與後台管理系統（C# WinForms × SQLite 3）\n• 本作品集網站本身（PHP 8 + SQLite 後台一鍵發布純靜態 SEO 網站、WebP 管線與 Mini-RAG 客服）。",
+            "weight": 1.35
+        },
+        {
+            "id": "qa_3",
+            "sourceType": "qa",
+            "sourceLabel": "Q&A 知識庫 · AI 商業影音",
+            "title": "你們有做 AI 商業影片、廣告概念片或 IG Reels / Shorts 短影音嗎？",
+            "keywords": "影片,影音,廣告,短影音,Reels,Shorts,IG,YouTube,保時捷,惡靈古堡,熱紅酒,聖誕,布偶,保單,健檢室,角色,動畫,直式,橫式",
+            "content": "有的！網站「AI 影音作品」區塊展示 5 支實戰作品：\n• 16:9 橫式商業概念片：《保時捷 × 惡靈古堡》AI 電影感概念片、《保時捷 × 熱紅酒跨聖誕》冬季品牌概念片、《布偶保單健檢室》角色動畫商業廣告。\n• 9:16 直式短影音：《布偶保單健檢室 — 門診手術盲點篇》與《溫暖品牌宣傳篇》，專為 IG Reels / YouTube Shorts 安全區與高完播率打造。",
+            "weight": 1.35
+        },
+        {
+            "id": "qa_4",
+            "sourceType": "qa",
+            "sourceLabel": "Q&A 知識庫 · UI/UX 與行銷作品",
+            "title": "除了 AI 之外，過去的 UI/UX、電商與平面攝影作品有哪些？",
+            "keywords": "UI,UX,介面,Figma,Design System,電商,長頁,Bowflex,Recoil,AU集團,官網,Ginipad,巨師庫,課件,臺大醫院,攝影,平面,插畫,角色",
+            "content": "作品集完整收錄 9+ 年跨 6 大產業的商業實績：\n• 多平台行動端 App 深／淺雙主題設計系統與遊戲化簽到\n• AU 集團跨國形象官網與中／越雙語活動頁\n• Bowflex & Recoil 高單價健身器材電商銷售長頁\n• Ginipad 智慧學校 & 巨師庫 10,000+ 互動課件平台\n• 臺大醫院千人大型活動主視覺、商業攝影與角色插畫系統。",
+            "weight": 1.35
+        },
+        {
+            "id": "qa_5",
+            "sourceType": "qa",
+            "sourceLabel": "Q&A 知識庫 · 工作流方法論",
+            "title": "導入 AI Agent 自動化工作流的流程與步驟是什麼？",
+            "keywords": "導入,流程,步驟,方法論,四階段,怎麼合作,怎麼開始,時間,排程,交付,驗證",
+            "content": "導入依循標準四階段交付架構：\n01 流程盤點與 AI 切入診斷（找出高重複痛點與商業 KPI）\n02 AI Agent 編排與規則建置（串接 Claude/ChatGPT/Gemini 與資安界線）\n03 AI 加速落地 × UI/UX 品管（快速出成品並消除廉價 AI 感）\n04 數據閉環與團隊複利（依 GA 數據與 Core Web Vitals 持續優化，規則文件化供團隊長期複用）。",
+            "weight": 1.35
+        },
+        {
+            "id": "qa_6",
+            "sourceType": "qa",
+            "sourceLabel": "Q&A 知識庫 · 合作與報價",
+            "title": "合作模式有哪些？怎麼計算報價或預約專案／面試？",
+            "keywords": "合作,報價,費用,價格,預算,多少錢,接案,外包,顧問,全職,面試,職缺,遠端,預約,洽談",
+            "content": "目前皆開放：全職 AI 工作流架構師／AI Product Builder 職缺、企業 AI 自動化導入顧問，以及高效率 MVP／網站／AI 影音外包專案（不限地區，皆可遠端或跨區彈性配合）。\n報價會依需求規模、交付內容與時程客製評估，歡迎直接寄信至 a65756751@yahoo.com.tw 提供您的需求或職缺說明（JD），通常於 24 小時內親自回覆！",
+            "weight": 1.35
+        },
+        {
+            "id": "qa_7",
+            "sourceType": "qa",
+            "sourceLabel": "Q&A 知識庫 · 資安與版權",
+            "title": "企業導入 AI 工作流會不會有資料外洩或版權疑慮？",
+            "keywords": "資安,保密,NDA,隱私,外洩,安全,版權,商用,合規,本地,離線,資料",
+            "content": "我們嚴格落實「去識別化」與「分層授權」防護：\n• 客戶未公開財報、個資與 NDA 機密絕不輸入公開訓練模型。\n• 敏感任務優先採用本地部署模型（例如本地 ONNX 語音與本地 SQLite 資料庫）或企業零保留 API。\n• 商業視覺與品牌素材皆經人工指導與原創精修把關，確保安全合規商用。",
+            "weight": 1.35
+        },
+        {
+            "id": "qa_8",
+            "sourceType": "qa",
+            "sourceLabel": "Q&A 知識庫 · 背景與信任背書",
+            "title": "林孝誠（Jerry Lin）的學歷、證照與團隊管理經歷為何？",
+            "keywords": "學歷,背景,經歷,經驗,幾年,證照,工業配線,電機,樹德,組長,管理,領導,簡報,董事長,自我介紹,林孝誠,Jerry",
+            "content": "林孝誠（Jerry Lin）畢業於樹德科技大學動畫與遊戲設計系，並具備電機修課與「中華民國丙級工業配線技術士」邏輯背景。\n擁有 9+ 年跨企業軟體、跨國遊戲、精品零售、醫療衛教與教育科技實戰經驗，曾擔任 8 人 UI/UX 專案組長並向董事長與 8 位高階主管簡報數位策略。",
+            "weight": 1.35
+        },
+        {
+            "id": "qa_9",
+            "sourceType": "qa",
+            "sourceLabel": "Q&A 知識庫 · 履歷與聯絡",
+            "title": "哪裡可以下載履歷表 PDF、作品集 PDF 或取得聯絡信箱？",
+            "keywords": "履歷,PDF,下載,作品集,信箱,email,聯絡,聯繫,mail,寄信,電話,找他",
+            "content": "您可以直接點擊網站上方或底部的「履歷 PDF」與「精選作品集 PDF」按鈕免費下載！\n聯絡信箱為：a65756751@yahoo.com.tw（點擊頁尾大信箱即可一鍵複製），也歡迎瀏覽「最新消息專欄」與「常見問題 30 問」深入了解實戰案例。",
+            "weight": 1.35
+        },
+        {
+            "id": "qa_10",
+            "sourceType": "qa",
+            "sourceLabel": "Q&A 知識庫 · SEO 與網站技術",
+            "title": "你們也能幫忙做符合 Google SEO / GEO 的品牌網站與內容自動化嗎？",
+            "keywords": "SEO,GEO,Google,排名,速度,WebP,Core Web Vitals,E-E-A-T,網站,架站,改版,部落格,文章,後台,靜態",
+            "content": "完全可以！本站本身就是實證案例：結合本地 PHP 8 + SQLite 後台管理、一鍵輸出純靜態高速網站（可直接部署 GitHub Pages）、全站自動 WebP 圖片壓縮、YouTube 零扣分點擊載入播放器，以及完整 Google E-E-A-T / JSON-LD / 專欄文章與 30 問知識庫架構。",
+            "weight": 1.35
+        },
+        {
+            "id": "work_ai-ebook",
+            "sourceType": "work",
+            "sourceLabel": "精選專案 · AI Agent 實戰",
+            "title": "聲閱電子書朗讀器 — Chrome 擴充套件 × AI 語音同步朗讀與雲端書庫",
+            "keywords": "SHENGYUE TTS · CHROME EXT,AI Agent 實戰,AI Agent 開發、Chrome Extension、TTS 語音朗讀、Google Drive OAuth,ShengYue TTS E-Book Reader — Chrome Extension & Cloud Audio Sync",
+            "content": "作品《聲閱電子書朗讀器 — Chrome 擴充套件 × AI 語音同步朗讀與雲端書庫》（SHENGYUE TTS · CHROME EXT / AI Agent 實戰）：運用 AI Agent 全端工作流獨立打造之電子書語音朗讀系統：整合深色／護眼米黃三主題、逐句高亮同步朗讀、0.5x–3.0x 原音調變速、背景合成 MP3 與 Google 雲端跨裝置書庫同步。\n解決方案：以 AI Agent 編排完整擴充套件與本地快取架構：支援書庫章節拖曳排序、即時逐句視覺高亮同步、背景自動合成並永久快取 MP3 音檔，更內建 Google Drive OAuth 一鍵雲端書庫同步與離線 JSON 備份。\n主要交付：Chrome 擴充套件與響應式雙欄閱讀器（淺色／護眼米黃／深色）、自然台灣口音語音朗讀引擎、逐句高亮與 0.5x–3.0x 原音調倍速控制、背景批次合成 MP3 快取與一鍵匯出有聲書功能、Google Cloud OAuth 跨電腦／手機書庫與音檔同步機制\n商業成果：完整驗證單人運用 AI Agent 從需求規格、互動介面到雲端 OAuth 同步與自動化測試的端到端軟體交付能力。",
+            "weight": 1.15
+        },
+        {
+            "id": "work_ai-voice",
+            "sourceType": "work",
+            "sourceLabel": "精選專案 · AI Agent 實戰",
+            "title": "本地免費 AI 語音生成工坊 — Grit & Ash × Qwen3-TTS 零 API 費用配音系統",
+            "keywords": "LOCAL AI VOICE STUDIO,AI Agent 實戰,AI Agent 開發、Local TTS / ONNX、WSOLA 音訊後製、零 API 成本,Local AI Voice Studio — Grit & Ash × Qwen3-TTS Zero-Cost Speech App",
+            "content": "作品《本地免費 AI 語音生成工坊 — Grit & Ash × Qwen3-TTS 零 API 費用配音系統》（LOCAL AI VOICE STUDIO / AI Agent 實戰）：運用 AI Agent 實戰打造之雙引擎本地配音工作站：整合 Kokoro 神經聲學＋開源 Qwen3-TTS 1.7B INT4 ONNX 免顯卡 CPU 推論，具備 WSOLA 變速不變調、波形監聽與錄音室降噪後製。\n解決方案：透過 AI Agent 打造專業錄音室級暗黑琥珀介面（Grit & Ash Voice Studio）與本地 Qwen3-TTS 推論介面：內建 WSOLA 波形相位對齊變速（0.5x–3.0x 不變調）、胸腔共鳴／沙啞顆粒微調、De-Hiss 降噪與無損 WAV／192kbps MP3 一鍵匯出。\n主要交付：Grit & Ash 暗黑波形監聽與多聲學參數後製工作站 UI、WSOLA 原音調變速引擎與「免重算 AI 即時套用後製」管線、Apache 2.0 開源 Qwen3-TTS 1.7B (INT4 ONNX) 免顯卡 CPU 本地推論介面、Takes 錄音歷史管理、台灣國語口音調校與 WAV/MP3 輸出\n商業成果：以零雲端 API 成本與 100% 本地隱私安全實現專業級配音生產力，完美結合 AI 工程能力與音訊視覺美學。",
+            "weight": 1.15
+        },
+        {
+            "id": "work_ai-pos",
+            "sourceType": "work",
+            "sourceLabel": "精選專案 · AI Agent 實戰",
+            "title": "50嵐門市 POS 收銀與後台管理系統 — AI Agent 協作 C# WinForms × SQLite",
+            "keywords": "50LAN POS · C# × SQLITE,AI Agent 實戰,AI Agent 開發、C# WinForms、SQLite 資料庫、POS 商業邏輯,50-Lan Beverage POS & Back-Office — AI-Assisted C# WinForms × SQLite",
+            "content": "作品《50嵐門市 POS 收銀與後台管理系統 — AI Agent 協作 C# WinForms × SQLite》（50LAN POS · C# × SQLITE / AI Agent 實戰）：運用 AI Agent 端到端開發之台灣手搖飲原生桌面 POS 軟體（.NET WinForms + SQLite 3）：涵蓋前場觸控點單、甜度冰量加料與環保杯法規折抵、掛單取單、電子發票杯貼與店長後台 KPI 稽核報表。\n解決方案：結合電機邏輯與 AI Coding Agent 規劃完整關聯式 SQLite 資料庫與雙權限介面：前台採高辨識度藍黃品牌色與實拍圖文菜單加速點單；後台提供店長級 KPI 儀表板、低庫存警示、作廢退單稽核日誌與 CSV 報表匯出，單一 EXE 免裝環境隨開即用。\n主要交付：C# (.NET 4.8 WinForms) 原生桌面應用程式與 SQLite 3 資料庫架構、前台收銀系統：圖文分類菜單、50嵐專屬客製化視窗、掛單／取單與找零結帳、符合台灣法規：環保杯折抵 NT$5、內含 5% 營業稅發票收據與製茶杯貼預覽、店長後台：營運 KPI 儀表板、庫存補貨、作廢稽核（Audit Log）與 CSV 匯出\n商業成果：證明 AI Agent 工作流不只侷限於網頁前端，更能精準駕馭複雜商業狀態機、資料庫交易與原生桌面軟體開發。",
+            "weight": 1.15
+        },
+        {
+            "id": "work_w1",
+            "sourceType": "work",
+            "sourceLabel": "精選專案 · UI/UX 介面",
+            "title": "多平台行動端產品 UI/UX 與雙主題系統設計",
+            "keywords": "MULTI-PLATFORM APP,UI/UX 介面,Figma、Design System、Mobile UI/UX,Multi-Platform Mobile UI/UX & Dual-Theme System",
+            "content": "作品《多平台行動端產品 UI/UX 與雙主題系統設計》（MULTI-PLATFORM APP / UI/UX 介面）：規劃行動端首頁、個人中心、錢包與遊戲化每日簽到系統，建立深／淺雙主題設計規範與模組化元件。\n解決方案：建立模組化卡片格線與雙主題色彩變數，將高頻操作（首頁分類、儲值提領、簽到彈窗與公告中心）收斂為直覺底部導覽與階梯獎勵視覺。\n主要交付：深／淺雙主題首頁與個人中心 UI/UX、錢包與多渠道金流介面規範、7日／30日遊戲化簽到與公告彈窗流程、Figma 元件庫與工程切圖標註\n商業成果：顯著降低多端維護與開發溝通成本，並透過視覺化簽到進度條有效強化每日登入回訪動線。",
+            "weight": 1.15
+        },
+        {
+            "id": "work_w2",
+            "sourceType": "work",
+            "sourceLabel": "精選專案 · 網頁視覺",
+            "title": "AU 集團跨國形象官網與多語系活動專頁",
+            "keywords": "AU GLOBAL GROUP,網頁視覺,品牌官網、多語系活動頁、Banner 視覺,AU Group Corporate Site & Multilingual Campaigns",
+            "content": "作品《AU 集團跨國形象官網與多語系活動專頁》（AU GLOBAL GROUP / 網頁視覺）：整合集團品牌官網、新聞中心、商務合作頁及跨語系（中文／越南語）高張力活動專頁與 Banner 系統。\n解決方案：形象官網採穩重留白與數據里程碑卡片建立信任感；活動專頁則運用強對比視覺階層、明確階梯表格與即時 CTA 提升轉換。\n主要交付：集團形象官網（首頁／新聞／關於／合作）、中／越雙語響應式活動專頁、輪播 Banner 與 VIP 等級勳章圖標\n商業成果：統一品牌對外視覺語言，大幅縮短跨區域活動上線排程並維持一致的商業視覺水準。",
+            "weight": 1.15
+        },
+        {
+            "id": "work_w3",
+            "sourceType": "work",
+            "sourceLabel": "精選專案 · 網頁視覺",
+            "title": "Bowflex & Recoil 頂級健身器材電商長頁設計",
+            "keywords": "BOWFLEX × RECOIL,網頁視覺,電商視覺、銷售長頁、轉換率優化,Bowflex & Recoil High-Ticket E-Commerce Pages",
+            "content": "作品《Bowflex & Recoil 頂級健身器材電商長頁設計》（BOWFLEX × RECOIL / 網頁視覺）：針對高單價進口健身器材打造高說服力電商商品詳情頁，融合紅點設計大獎背書、空間比較與場景訴求。\n解決方案：以消費者痛點切入（「14 分鐘燃燒 2.5 倍卡路里」、「零衝擊保護關節」、「極省佔地空間」），搭配暗黑科技感與實拍對比圖建立價值感。\n主要交付：Bowflex Max Trainer M5 完整銷售頁、Recoil S2 懸吊訓練系統電商視覺頁、檔期促銷輪播圖與折扣廣告素材\n商業成果：清楚傳遞高單價商品核心差異化賣點，有效縮短顧客線上諮詢與下單決策路徑。",
+            "weight": 1.15
+        },
+        {
+            "id": "work_w4",
+            "sourceType": "work",
+            "sourceLabel": "精選專案 · UI/UX 介面",
+            "title": "Ginipad 智慧學校 & 巨師庫 10,000+ 互動課件平台",
+            "keywords": "GINIPAD × EDTECH,UI/UX 介面,EdTech UI/UX、遊戲化引導、O2O 平台,Ginipad Smart School & 10K+ Courseware Platform",
+            "content": "作品《Ginipad 智慧學校 & 巨師庫 10,000+ 互動課件平台》（GINIPAD × EDTECH / UI/UX 介面）：設計跨國教育科技平台註冊開通流程、新手任務引導、萬本互動課件／電子大書介面與超腦麥斯電商購物車。\n解決方案：導入清晰的分齡課件篩選器、遊戲模板庫視覺化卡片，並設計「登入任務」與「巨幣獎勵」引導流程降低新手流失率。\n主要交付：Ginipad 創校註冊／登入／回饋全流程 UI/UX、巨師庫課件中心與電子大書介面、新手引導任務流程與超腦麥斯教具商城\n商業成果：成功串聯 10,000+ 線上互動資源的瀏覽動線，讓老師與家長能快速上手並完成帳號啟用。",
+            "weight": 1.15
+        },
+        {
+            "id": "work_w5",
+            "sourceType": "work",
+            "sourceLabel": "精選專案 · UI/UX 介面",
+            "title": "無恩咖啡 RWD 行動官網 & 兒童英語遊戲 APP UI/UX",
+            "keywords": "UN COFFEE × DISCOVERY,UI/UX 介面,RWD 響應式、Game UI/UX、Mobile First,UN Coffee Mobile RWD & Kids Learning Game UI/UX",
+            "content": "作品《無恩咖啡 RWD 行動官網 & 兒童英語遊戲 APP UI/UX》（UN COFFEE × DISCOVERY / UI/UX 介面）：橫跨精品咖啡品牌行動端 RWD 網頁與幼兒互動英語學習遊戲地圖、關卡選單及啟動頁設計。\n解決方案：無恩咖啡以溫潤留白與清晰餐點／分店卡片優化單手瀏覽；英語學習 APP 則採高飽和互動地圖與大按鈕觸控熱區降低誤觸。\n主要交付：無恩咖啡行動端 RWD 品牌與餐點頁、Discovery English 兒童遊戲關卡地圖 UI/UX、多款行動端 APP 品牌啟動頁（Splash Screen）\n商業成果：展現跨品類、跨年齡層的 UI/UX 風格駕馭力，兼顧行動端觸控人因與品牌辨識度。",
+            "weight": 1.15
+        },
+        {
+            "id": "work_w6",
+            "sourceType": "work",
+            "sourceLabel": "精選專案 · 平面與攝影",
+            "title": "Bear Fit 熊熊來運動 品牌視覺與全通路行銷物",
+            "keywords": "BEAR FIT GYM,平面與攝影,品牌識別、平面印刷、社群行銷,Bear Fit Brand Identity & Omnichannel Print",
+            "content": "作品《Bear Fit 熊熊來運動 品牌視覺與全通路行銷物》（BEAR FIT GYM / 平面與攝影）：從 0 建置自然系健身房品牌線上線下視覺體系，涵蓋名片、新手村活動 DM、飲品菜單、體驗券與商用器材型錄。\n解決方案：發展親切的熊熊造型識別與「健身房的新手村計畫」RPG 主題企劃，並為高階 TITAN 系列器材設計極簡黑金商用型錄。\n主要交付：熊頭造型名片、5日體驗券與輕食飲品菜單、開幕／週年慶／新手村系列海報與傳單、TITAN 頂級商用健身器材商品型錄、FB / IG / LINE 節慶與團報社群圖\n商業成果：從零建構一致的品牌記憶點，成功串聯線下實體傳單與線上社群廣告導流。",
+            "weight": 1.15
+        },
+        {
+            "id": "work_w7",
+            "sourceType": "work",
+            "sourceLabel": "精選專案 · 平面與攝影",
+            "title": "精品眼鏡商業攝影與品牌質感影像企劃",
+            "keywords": "ROAV × BOUTIQUE OPTICAL,平面與攝影,商業攝影、光影構圖、影像後製,Boutique Eyewear Commercial Photography",
+            "content": "作品《精品眼鏡商業攝影與品牌質感影像企劃》（ROAV × BOUTIQUE OPTICAL / 平面與攝影）：統籌 ROAV 摺疊墨鏡、手工無框眼鏡與人像穿搭拍攝，獨立完成場景陳列、自然光／棚燈控光與商業修圖調色。\n解決方案：運用石材、原木盒、暖燭光與斜射日光控制鏡面折射，結合微距手部組裝特寫與度假感人像穿搭，完整展現品牌工藝與配戴氛圍。\n主要交付：ROAV 摺疊墨鏡情境組圖與自然光影特寫、精品無框眼鏡暖調工藝靜物攝影、結構細節微距拍攝與時尚人像穿搭照\n商業成果：直接用於官方社群與 Meta 廣告投放，大幅拉升商品高級感與廣告點擊互動表現。",
+            "weight": 1.15
+        },
+        {
+            "id": "work_w8",
+            "sourceType": "work",
+            "sourceLabel": "精選專案 · 插畫角色",
+            "title": "原創角色概念設計、三視圖與遊戲美術資產",
+            "keywords": "ORIGINAL IP & GAME ART,插畫角色,角色設定、遊戲美術、Spine 2D / 插畫,Character Concept Art, Turnarounds & Game Assets",
+            "content": "作品《原創角色概念設計、三視圖與遊戲美術資產》（ORIGINAL IP & GAME ART / 插畫角色）：源自遊戲美術與動畫科班底蘊，涵蓋角色三視圖設定、表情頭像、趣味二創插畫、遊戲道具圖標與 ZBrush 3D 基礎。\n解決方案：從剪影辨識度與色彩分層出發，繪製正面／側面／背面標準三視圖與高識別度遊戲道具 Icon，並能銜接 Spine 2D 動態製作。\n主要交付：原創角色標準三視圖（正／背／側）、多風格角色頭像與趣味插畫創作、遊戲道具圖標與概念立繪\n商業成果：讓 UI/UX 設計不只停留在排版層次，更能為遊戲與品牌注入獨一無二的角色生命力。",
+            "weight": 1.15
+        },
+        {
+            "id": "video_v-porsche-re",
+            "sourceType": "video",
+            "sourceLabel": "AI 影音作品 · FEATURED · 16:9",
+            "title": "保時捷 × 惡靈古堡 — AI 電影感概念片",
+            "keywords": "AI 跨界概念廣告,FEATURED · 16:9,AI 電影運鏡、字幕敘事、跨界概念,影片,影音,廣告,短影音,YouTube",
+            "content": "影音作品《保時捷 × 惡靈古堡 — AI 電影感概念片》（AI 跨界概念廣告）：融合豪華跑旅質感與迷霧末日氛圍的 AI 商業影像示範，完整呈現電影運鏡調度、冷暖光影一致性與節奏剪輯。\n觀看連結：https://youtu.be/Slj2dsLWoIg",
+            "weight": 1.18
+        },
+        {
+            "id": "video_v-porsche-xmas",
+            "sourceType": "video",
+            "sourceLabel": "AI 影音作品 · 16:9 FILM",
+            "title": "保時捷 × 熱紅酒跨聖誕 — 冬季品牌概念片",
+            "keywords": "AI 節慶品牌廣告,16:9 FILM,品牌氛圍、雪景控光、多鏡頭一致,影片,影音,廣告,短影音,YouTube",
+            "content": "影音作品《保時捷 × 熱紅酒跨聖誕 — 冬季品牌概念片》（AI 節慶品牌廣告）：以北歐雪景、溫暖木屋與精品車身烤漆反射打造節慶情緒張力，示範 AI 多鏡頭色彩與風格統一控制。\n觀看連結：https://youtu.be/CgwNlX1iXT4",
+            "weight": 1.18
+        },
+        {
+            "id": "video_v-ragdoll-ad",
+            "sourceType": "video",
+            "sourceLabel": "AI 影音作品 · 16:9 COMMERCIAL",
+            "title": "布偶保單健檢室 — 角色動畫商業廣告",
+            "keywords": "AI 角色商業廣告,16:9 COMMERCIAL,IP 角色一致、金融行銷、動畫廣告,影片,影音,廣告,短影音,YouTube",
+            "content": "影音作品《布偶保單健檢室 — 角色動畫商業廣告》（AI 角色商業廣告）：將生硬的保險條款轉化為具記憶點的布偶貓醫師 IP 角色，透過高對比紅黑視覺與動畫節奏提升社群注意力。\n觀看連結：https://youtu.be/hc8ZzyK5Azw",
+            "weight": 1.18
+        },
+        {
+            "id": "video_v-ragdoll-short",
+            "sourceType": "video",
+            "sourceLabel": "AI 影音作品 · 9:16 SHORTS / REELS",
+            "title": "布偶保單健檢室 — 門診手術盲點篇",
+            "keywords": "AI 直式痛點短影音,9:16 SHORTS / REELS,9:16 直式、IG Safe Zone、痛點鉤子,影片,影音,廣告,短影音,YouTube",
+            "content": "影音作品《布偶保單健檢室 — 門診手術盲點篇》（AI 直式痛點短影音）：依 IG Reels 與 Shorts 安全區精準構圖與排版字幕，以 3D 布偶貓醫師切中門診手術理賠盲點，強化前 3 秒留存與私訊導流轉換。\n觀看連結：https://youtube.com/shorts/aGD9td5NgQ8",
+            "weight": 1.18
+        },
+        {
+            "id": "video_v-ragdoll-promo",
+            "sourceType": "video",
+            "sourceLabel": "AI 影音作品 · 9:16 SHORTS / REELS",
+            "title": "布偶保單健檢室 — 溫暖品牌宣傳篇",
+            "keywords": "AI 品牌情感宣傳短影音,9:16 SHORTS / REELS,角色對嘴、情感共鳴、品牌宣傳,影片,影音,廣告,短影音,YouTube",
+            "content": "影音作品《布偶保單健檢室 — 溫暖品牌宣傳篇》（AI 品牌情感宣傳短影音）：以 3D 布偶貓醫師直視鏡頭的情感開場「你把全世界都照顧好了」，展現 AI 角色表情微動態、對嘴節奏與高共鳴品牌溫度。\n觀看連結：https://youtube.com/shorts/3i9oDqR9qtA",
+            "weight": 1.18
+        },
+        {
+            "id": "faq_1",
+            "sourceType": "faq",
+            "sourceLabel": "常見問題 FAQ",
+            "title": "01. 林孝誠（Jerry Lin）目前的核心定位是什麼？為什麼主打 AI Agent 與 AI 工作流？",
+            "keywords": "常見問題,FAQ,AI Agent,工作流",
+            "content": "我的核心定位是「AI Agent 應用與自動化工作流架構師」，並以過去 9+ 年累積的 UI/UX 系統設計與數位行銷轉換作為輔助護城河。相較於只會下單一指令的 Prompt 玩家，我能把需求拆解成多步驟自動化管線，並用資深產品與行銷眼光確保最終產出可直接上線創造商業價值。",
+            "weight": 1.1
+        },
+        {
+            "id": "faq_2",
+            "sourceType": "faq",
+            "sourceLabel": "常見問題 FAQ",
+            "title": "02. 「AI Agent 工作流」跟一般日常用 ChatGPT 聊天問答有什麼本質差別？",
+            "keywords": "常見問題,FAQ,AI Agent,工作流",
+            "content": "一般聊天是單次問答、每次重來且品質不穩；AI Agent 工作流則是把任務拆成「資料輸入 → 規則約束 → 工具執行（寫程式、讀寫資料庫、圖片壓縮、瀏覽器測試）→ 品質驗收」的標準化管線，能跨步驟自動推進並穩定複製交付成果。",
+            "weight": 1.1
+        },
+        {
+            "id": "faq_3",
+            "sourceType": "faq",
+            "sourceLabel": "常見問題 FAQ",
+            "title": "03. 你實際用 AI Agent 打造過哪些可運作的產品、工具或自動化系統？",
+            "keywords": "常見問題,FAQ,AI Agent,工作流",
+            "content": "包含您現在瀏覽的整座個人網站（PHP 8 + SQLite 後台一鍵發布純靜態 SEO 網站與 WebP 壓縮管線），以及先前透過 AI Agent 實戰打造的「聲閱電子書朗讀器（TTS）」、「本地免費 AI 語音生成 App」、「ContextSub Chrome 擴充套件」、「50嵐 POS 點單原型」與多款商業文案／旅遊／健康 App 原型。",
+            "weight": 1.1
+        },
+        {
+            "id": "faq_4",
+            "sourceType": "faq",
+            "sourceLabel": "常見問題 FAQ",
+            "title": "04. 目前開放哪些合作模式？AI 工作流全職職缺、企業導入顧問或專案外包都可以嗎？",
+            "keywords": "常見問題,FAQ,AI Agent,工作流",
+            "content": "皆開放！包含 AI Agent 應用工程／AI 工作流架構師／AI Product Builder 全職職缺、企業設計與行銷團隊的 AI 自動化導入顧問，以及高效率 MVP 原型與自動化網站建置專案，不限地區，全面支援遠端與跨區彈性協作。",
+            "weight": 1.1
+        },
+        {
+            "id": "faq_5",
+            "sourceType": "faq",
+            "sourceLabel": "常見問題 FAQ",
+            "title": "05. 你的 UI/UX 與數位行銷背景，在 AI Agent 專案中扮演什麼關鍵角色？",
+            "keywords": "常見問題,FAQ,AI Agent,工作流",
+            "content": "這是避免「廉價 AI 感」的最大關鍵。許多純技術打造的 AI 應用或網頁介面混亂、沒有說服力；我的 9+ 年 UI/UX 設計系統與 Meta/GA 商業轉換底蘊，能確保 AI 生成的介面符合人因直覺、視覺高級，且文案與結構直接對準點擊率與轉換率。",
+            "weight": 1.1
+        },
+        {
+            "id": "faq_6",
+            "sourceType": "faq",
+            "sourceLabel": "常見問題 FAQ",
+            "title": "06. 導入 AI Agent 工作流通常需要經過哪四個階段？企業團隊好上手嗎？",
+            "keywords": "常見問題,FAQ,AI Agent,工作流",
+            "content": "依循四階段導入架構：01 盤點高耗時重複痛點與 KPI → 02 建立多代理 AI Agent 編排規則與資安界線 → 03 AI 加速原型／內容落地並由 UI/UX 品管把關 → 04 接上 GA 與成效指標迭代。所有規則都會文件化，讓非工程背景的團隊成員也能照表操作。",
+            "weight": 1.1
+        },
+        {
+            "id": "faq_7",
+            "sourceType": "faq",
+            "sourceLabel": "常見問題 FAQ",
+            "title": "07. 企業導入 AI 工具時最擔心機密外洩與版權問題，你如何建立資安防護界線？",
+            "keywords": "常見問題,FAQ,AI Agent,工作流",
+            "content": "嚴格落實「去識別化」與「分層授權」原則：客戶未公開財報、真實個資與 NDA 機密絕不直接餵給公開訓練模型，敏感作業優先採用本地部署模型（如本地語音／本地資料庫）或企業零保留 API；商業視覺與品牌核心皆經人工審核與原創精修，確保合法商用。",
+            "weight": 1.1
+        },
+        {
+            "id": "faq_8",
+            "sourceType": "faq",
+            "sourceLabel": "常見問題 FAQ",
+            "title": "08. 你主要整合哪些 AI 模型與工具來打造自動化工作流？",
+            "keywords": "常見問題,FAQ,AI Agent,工作流",
+            "content": "依任務特性進行多模型混搭：以 Claude 與 ChatGPT 處理架構規劃、程式碼與長文邏輯；以 Gemini 處理多模態分析與視覺理解；搭配圖像生成模型、Figma AI、自動化腳本（PHP / JS / Python）與瀏覽器自動化驗證工具，讓每個模型發揮最強項。",
+            "weight": 1.1
+        },
+        {
+            "id": "faq_9",
+            "sourceType": "faq",
+            "sourceLabel": "常見問題 FAQ",
+            "title": "09. 除了 AI 工作流本身，也能一併承接網站改版、SEO/GEO 內容矩陣或電商視覺優化嗎？",
+            "keywords": "常見問題,FAQ,AI Agent,工作流",
+            "content": "完全可以。正因為結合了 AI 自動化管線與原本的 UI/UX、行銷轉換專長，我可以一站式交付「品牌網站＋自動靜態發布後台＋Google E-E-A-T / GEO 專文與 30 問知識庫＋WebP 速度優化」，交付速度遠勝傳統接案流程。",
+            "weight": 1.1
+        },
+        {
+            "id": "faq_10",
+            "sourceType": "faq",
+            "sourceLabel": "常見問題 FAQ",
+            "title": "10. 如何快速檢視完整履歷、討論 AI 導入需求或安排面試？",
+            "keywords": "常見問題,FAQ,AI Agent,工作流",
+            "content": "可直接在本頁下載「林孝誠履歷表 PDF」與「精選作品集 PDF」，或點選頁首「聯絡合作」寄信至 a65756751@yahoo.com.tw（點擊信箱即自動複製）。歡迎提供您的團隊痛點或職缺說明（JD），通常於 24 小時內親自回覆。",
+            "weight": 1.1
+        },
+        {
+            "id": "art_ai-agent-workflow-architecture",
+            "sourceType": "article",
+            "sourceLabel": "實戰專欄 · AI Agent 架構",
+            "title": "企業與個人如何導入 AI Agent？拆解 5 個真正能讓產出倍增的 AI 自動化工作流實戰架構",
+            "keywords": "AI Agent 導入,AI 自動化工作流,多代理系統,Claude 工作流,人機協作品管,AI 生產力架構",
+            "content": "專欄文章《企業與個人如何導入 AI Agent？拆解 5 個真正能讓產出倍增的 AI 自動化工作流實戰架構》：還在把 ChatGPT 當作聊天搜尋引擎用？從真實專案拆解「單次提示詞」與「多代理 AI Agent 工作流」的本質差異，公開 5 個可重複執行的自動化架構心法。（可至網站「最新消息」分頁閱讀完整內容）",
+            "weight": 1
+        },
+        {
+            "id": "art_ai-agent-vibe-coding-prototype",
+            "sourceType": "article",
+            "sourceLabel": "實戰專欄 · AI 全端原型",
+            "title": "從概念到上線只要幾天：用 AI Agent 與 Figma 打造「設計即程式碼」的全端自動化交付流程",
+            "keywords": "AI Agent 開發,Vibe Coding 工作流,AI 全端原型,設計即程式碼,MVP 快速開發,Figma AI 協作",
+            "content": "專欄文章《從概念到上線只要幾天：用 AI Agent 與 Figma 打造「設計即程式碼」的全端自動化交付流程》：傳統從企劃、切版到接後端動輒數週？公開我如何結合 AI Coding Agent、系統規格拆解與 UI/UX 底蘊，快速獨立打造 TTS 電子書朗讀器、POS 系統與 PHP+SQLite 靜態發布網站。（可至網站「最新消息」分頁閱讀完整內容）",
+            "weight": 1
+        },
+        {
+            "id": "art_ai-seo-geo-content-automation",
+            "sourceType": "article",
+            "sourceLabel": "實戰專欄 · AI SEO 與 GEO",
+            "title": "2026 AI 搜尋（GEO）時代怎麼做自動化內容矩陣？用 AI Agent 建置高 E-E-A-T 的 SEO 獲客系統",
+            "keywords": "AI SEO 自動化,GEO 生成式引擎優化,Google E-E-A-T,AI Overviews 優化,JSON-LD 結構化資料,自動化內容矩陣",
+            "content": "專欄文章《2026 AI 搜尋（GEO）時代怎麼做自動化內容矩陣？用 AI Agent 建置高 E-E-A-T 的 SEO 獲客系統》：Google AI Overviews 改變了搜尋流量遊戲規則！拆解如何用 AI Agent 自動化建置語意 HTML、JSON-LD 結構化資料、30 問知識庫與 WebP 測速優化，打造會自己獲客的官網引擎。（可至網站「最新消息」分頁閱讀完整內容）",
+            "weight": 1
+        },
+        {
+            "id": "art_ai-marketing-cro-funnel-workflow",
+            "sourceType": "article",
+            "sourceLabel": "實戰專欄 · AI 行銷與轉換",
+            "title": "AI 工作流如何重塑高轉換電商與數位行銷？從競品分析、視覺生成到 A/B 測試的自動化實戰",
+            "keywords": "AI 行銷工作流,電商 CRO 優化,AI 廣告素材生成,高單價商品頁,數位行銷自動化,轉換漏斗設計",
+            "content": "專欄文章《AI 工作流如何重塑高轉換電商與數位行銷？從競品分析、視覺生成到 A/B 測試的自動化實戰》：把 9+ 年高單價電商長頁（Bowflex / Recoil）與 Meta/GA 投放經驗注入 AI 自動化工作流：拆解如何倍速產出直擊痛點的銷售漏斗與高點擊廣告變體。（可至網站「最新消息」分頁閱讀完整內容）",
+            "weight": 1
+        },
+        {
+            "id": "art_ai-visual-art-direction-pipeline",
+            "sourceType": "article",
+            "sourceLabel": "實戰專欄 · AI 視覺工作流",
+            "title": "AI 生成視覺如何避免「廉價 AI 感」？結合商業攝影控光思維的精品級 AI 視覺工作流指南",
+            "keywords": "AI 視覺工作流,Midjourney 藝術指導,AI 商業攝影,去 AI 感技巧,精品視覺設計,WebP 圖片優化",
+            "content": "專欄文章《AI 生成視覺如何避免「廉價 AI 感」？結合商業攝影控光思維的精品級 AI 視覺工作流指南》：為什麼同樣用 AI 生圖，有人做出來像塑膠感圖庫，有人卻能直接當精品品牌主視覺？結合 5 年精品眼鏡棚拍控光底蘊，公開打造高質感 AI 視覺工作流的 4 大關鍵。（可至網站「最新消息」分頁閱讀完整內容）",
+            "weight": 1
+        }
+    ]
+}

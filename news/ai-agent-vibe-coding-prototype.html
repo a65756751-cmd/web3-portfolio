@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Agent 全端開發：從設計到上線工作流 | 林孝誠</title>
+  <meta name="description" content="如何用 AI Agent 實現設計即程式碼與高速 MVP 交付？拆解從需求規格、Design Tokens、全端實作到自動化瀏覽器驗收的實戰工作流。" />
+  <meta name="keywords" content="AI Agent 開發, Vibe Coding 工作流, AI 全端原型, 設計即程式碼, MVP 快速開發, Figma AI 協作" />
+  <meta name="author" content="林孝誠 Jerry Lin" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:title" content="從概念到上線只要幾天：用 AI Agent 與 Figma 打造「設計即程式碼」的全端自動化交付流程" />
+  <meta property="og:description" content="如何用 AI Agent 實現設計即程式碼與高速 MVP 交付？拆解從需求規格、Design Tokens、全端實作到自動化瀏覽器驗收的實戰工作流。" />
+  <meta property="og:image" content="../assets/news/news-1.webp" />
+  <meta property="article:published_time" content="2026-12-26T09:00:00+08:00" />
+  <meta property="article:author" content="林孝誠 Jerry Lin" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="從概念到上線只要幾天：用 AI Agent 與 Figma 打造「設計即程式碼」的全端自動化交付流程" />
+  <meta name="twitter:description" content="如何用 AI Agent 實現設計即程式碼與高速 MVP 交付？拆解從需求規格、Design Tokens、全端實作到自動化瀏覽器驗收的實戰工作流。" />
+  <meta name="twitter:image" content="../assets/news/news-1.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../news.css?v=20261231032804" />
+  <link rel="stylesheet" href="../chatbot.css?v=20261231032804" />
+
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "BlogPosting",
+            "headline": "從概念到上線只要幾天：用 AI Agent 與 Figma 打造「設計即程式碼」的全端自動化交付流程",
+            "description": "如何用 AI Agent 實現設計即程式碼與高速 MVP 交付？拆解從需求規格、Design Tokens、全端實作到自動化瀏覽器驗收的實戰工作流。",
+            "image": {
+                "@type": "ImageObject",
+                "url": "../assets/news/news-1.webp",
+                "caption": "當 UI/UX 設計系統邏輯結合 AI Coding Agent，單人也能以極高完成度推動從構想到上線的完整全端交付。"
+            },
+            "datePublished": "2026-12-26T09:00:00+08:00",
+            "dateModified": "2026-12-31T09:00:00+08:00",
+            "articleSection": "AI 全端原型",
+            "keywords": "AI Agent 開發, Vibe Coding 工作流, AI 全端原型, 設計即程式碼, MVP 快速開發, Figma AI 協作",
+            "wordCount": 1232,
+            "inLanguage": "zh-Hant",
+            "author": {
+                "@type": "Person",
+                "name": "林孝誠 Jerry Lin",
+                "jobTitle": "AI Agent 應用與自動化工作流架構師 × UI/UX 數位策略",
+                "url": "../index.html#about"
+            },
+            "publisher": {
+                "@type": "Person",
+                "name": "林孝誠 Jerry Lin"
+            },
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "./ai-agent-vibe-coding-prototype.html"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "首頁",
+                    "item": "../index.html"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "最新消息",
+                    "item": "./index.html"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "從概念到上線只要幾天：用 AI Agent 與 Figma 打造「設計即程式碼」的全端自動化交付流程",
+                    "item": "./ai-agent-vibe-coding-prototype.html"
+                }
+            ]
+        }
+    ]
+}
+  </script>
+</head>
+<body>
+  <header class="news-topbar">
+    <a href="../index.html" class="news-brand" aria-label="返回林孝誠 Jerry Lin 首頁">
+      <svg width="24" height="16" viewBox="0 0 36 24" fill="none" aria-hidden="true">
+        <rect x="1.2" y="1.2" width="33.6" height="21.6" rx="6.5" stroke="#ffffff" stroke-width="1.5" />
+        <rect x="6.5" y="6" width="23" height="12" rx="3.5" stroke="rgba(255,179,102,0.85)" stroke-width="1.2" />
+      </svg>
+      <span>JERRY LIN</span>
+    </a>
+    <nav class="news-nav" aria-label="主要導覽">
+      <a href="../index.html">首頁</a>
+      <a href="../index.html#work">精選作品</a>
+      <a href="index.html">最新消息</a>
+      <a href="../faq/index.html">常見問題</a>
+      <a href="../index.html#contact" class="news-pill-cta">聯絡合作</a>
+    </nav>
+  </header>
+
+  <main class="article-container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">首頁</a>
+      <span class="sep">/</span>
+      <a href="index.html">最新消息</a>
+      <span class="sep">/</span>
+      <span aria-current="page">AI 全端原型</span>
+    </nav>
+
+    <article itemscope itemtype="https://schema.org/BlogPosting">
+      <header class="article-header">
+        <div class="news-meta-row">
+          <span class="news-cat-badge">AI 全端原型</span>
+          <time itemprop="datePublished" datetime="2026-12-26">發布於 2026-12-26</time>
+          <span>約 7 分鐘閱讀</span>
+          <span>作者：林孝誠 Jerry Lin</span>
+        </div>
+        <h1 class="article-title" itemprop="headline">從概念到上線只要幾天：用 AI Agent 與 Figma 打造「設計即程式碼」的全端自動化交付流程</h1>
+        <p class="article-lead" itemprop="description">傳統從企劃、切版到接後端動輒數週？公開我如何結合 AI Coding Agent、系統規格拆解與 UI/UX 底蘊，快速獨立打造 TTS 電子書朗讀器、POS 系統與 PHP+SQLite 靜態發布網站。</p>
+      </header>
+
+      <figure class="article-figure">
+        <img src="../assets/news/news-1.webp" alt="深色工作室螢幕展示 AI Agent 輔助介面系統與程式碼同步架構的實景視覺圖" width="1280" height="720" decoding="async" loading="eager" fetchpriority="high" itemprop="image" />
+        <figcaption>當 UI/UX 設計系統邏輯結合 AI Coding Agent，單人也能以極高完成度推動從構想到上線的完整全端交付。</figcaption>
+      </figure>
+
+      <div class="article-prose" itemprop="articleBody">
+<p>過去推出一個新功能或數位工具，從需求訪談、畫 Wireframe、精修 Figma 設計稿、前後端開會估期到測試上線，常常一拖就是一兩個月。但到了 2026 年，透過 <strong>AI Coding Agent 搭配嚴謹的產品規格與 UI/UX 系統思維</strong>，我已經能將多個獨立應用——包含「聲閱電子書朗讀器（TTS）」、「本地語音生成 App」、「Chrome 字幕外掛」、「POS 點單原型」以及您正在瀏覽的這座網站——在幾天內推進到可實際運行的上線水準。</p>
+
+<h2>1. 為什麼很多人用 AI 寫程式越寫越亂？因為少了「架構規格」</h2>
+<p>如果只丟給 AI 一句「幫我做一個作品集網站」，它確實能生出能看的畫面，但只要需求稍微複雜（例如加上 SQLite 後台、圖片自動壓縮、中英雙語切換與 RWD 響應式），程式碼就會迅速失控。我習慣借鏡電機邏輯與過去 <a href="../index.html#work">多平台系統設計經驗</a>，先定義清楚三件事再讓 Agent 動工：</p>
+<ul>
+  <li><strong>資料層契約</strong>：資料庫欄位、JSON 結構與前後台分離邊界（例如本站採「本地 PHP+SQLite 編輯 → 一鍵輸出純靜態部署」）。</li>
+  <li><strong>設計系統變數（Design Tokens）</strong>：統一色彩語意、字級階層、圓角與 390px / 768px / 1440px 斷點規則。</li>
+  <li><strong>明確驗收條件</strong>：零語法錯誤、圖片全轉 WebP 並附寬高屬性、瀏覽器實測無 Console 報錯與無水平溢出。</li>
+</ul>
+
+<h2>2. 把 UI/UX 專業轉化為 AI Agent 的「審美護城河」</h2>
+<p>這也是為什麼 <strong>UI/UX 背景在 AI 時代反而成為絕佳輔重點</strong>：AI 很會寫出「功能正常但像十年前模板」的畫面，卻很難自行掌握視覺呼吸感、光影對比與微互動節奏。當我們把明確的視覺參考、間距比例與互動回饋寫進規格，AI Agent 就能高速落地出具備高品牌辨識度的產品介面。</p>
+
+<h2>3. 導入「自動化瀏覽器 QA 迴圈」，把除錯成本降到最低</h2>
+<p>在我的 <a href="ai-agent-workflow-architecture.html">AI Agent 自動化工作流</a>中，寫完程式碼從來不是結束，而是立即啟動自動化驗證階段：自動檢查語法、驗證 JSON-LD、啟動本地測試伺服器，並以瀏覽器代理實際巡檢桌機與手機版面、點擊篩選與表單流程、截圖確認視覺零破版，才算正式交付。</p>
+
+<h2>4. 實務場景：什麼專案最適合導入 AI 全端原型流程？</h2>
+<ul>
+  <li><strong>新創與企業內部 MVP 驗證</strong>：先用 3–5 天做出真能點、真能存資料的互動原型拿去測市場，而非花三個月盲目開發。</li>
+  <li><strong>個人品牌與企業高轉換官網</strong>：同時兼顧客製化品牌美學、輕量自管後台與極速靜態載入效能。</li>
+  <li><strong>內部效率小工具</strong>：如本地端語音合成器、批次圖片轉檔工具、瀏覽器外掛或特定流程儀表板。</li>
+</ul>
+
+<h2>結語：從「畫設計稿的人」進化為「交付產品的人」</h2>
+<p>AI Agent 讓具備系統思維與美學判斷力的跨領域人才，擁有前所未有的端到端執行力。想了解如何將這套方法結合自動化內容獲客，請接著閱讀 <a href="ai-seo-geo-content-automation.html">2026 GEO 自動化 SEO 系統指南</a>，或直接前往<a href="../index.html#contact">聯絡區</a>討論您的產品原型想法。</p>
+      </div>
+
+      <div class="article-keywords" aria-label="文章關鍵字">
+<span class="article-keyword-tag">#AI Agent 開發</span><span class="article-keyword-tag">#Vibe Coding 工作流</span><span class="article-keyword-tag">#AI 全端原型</span><span class="article-keyword-tag">#設計即程式碼</span><span class="article-keyword-tag">#MVP 快速開發</span><span class="article-keyword-tag">#Figma AI 協作</span>
+      </div>
+
+      <!-- E-E-A-T Author Credentials Card -->
+      <aside class="author-box" aria-label="關於作者">
+        <img src="../assets/uploads/portrait_custom.webp" alt="林孝誠 Jerry Lin AI Agent 工作流架構師形象照" class="author-avatar" width="1024" height="944" decoding="async" loading="lazy" />
+        <div>
+          <div class="author-name">林孝誠 Jerry Lin</div>
+          <div class="author-role">AI Agent 應用與自動化工作流架構師 · 輔以 9+ 年 UI/UX 與數位行銷轉換底蘊</div>
+          <p class="author-desc">樹德科技大學動畫與遊戲設計系畢業、具備丙級工業配線技術士證照與電機修課背景。實戰運用 AI Agent 打造多款自動化系統與互動工具，並以 8 人團隊領導與跨產業 UI/UX、CRO 經驗把關商業級交付品質。</p>
+          <div class="author-links">
+            <a href="../index.html#methodology">四階段 AI 工作流架構 →</a>
+            <a href="../index.html#work">瀏覽實戰作品集 →</a>
+            <a href="../faq/index.html">常見問題 30 問 →</a>
+            <a href="../assets/JerryLin_Resume.pdf" download>下載履歷 PDF ↗</a>
+          </div>
+        </div>
+      </aside>
+    </article>
+
+    <section class="related-section" aria-label="延伸閱讀">
+      <h2 class="related-heading">延伸閱讀 · 更多設計實戰觀點</h2>
+      <div class="related-grid">
+        <a href="ai-seo-geo-content-automation.html" class="related-card">
+          <img src="../assets/news/news-4.webp" alt="深色質感行動裝置呈現 AI 數據進度環與現代化內容成長追蹤介面示意圖" width="1280" height="720" decoding="async" loading="lazy" />
+          <div class="related-card-body">
+            <span class="news-cat-badge" style="width:fit-content;">AI SEO 與 GEO</span>
+            <h3 class="related-card-title">2026 AI 搜尋（GEO）時代怎麼做自動化內容矩陣？用 AI Agent 建置高 E-E-A-T 的 SEO 獲客系統</h3>
+          </div>
+        </a>
+        <a href="ai-marketing-cro-funnel-workflow.html" class="related-card">
+          <img src="../assets/news/news-2.webp" alt="暗黑科技感高端居家健身器材商業視覺與電商轉換場景光影示意圖" width="1280" height="720" decoding="async" loading="lazy" />
+          <div class="related-card-body">
+            <span class="news-cat-badge" style="width:fit-content;">AI 行銷與轉換</span>
+            <h3 class="related-card-title">AI 工作流如何重塑高轉換電商與數位行銷？從競品分析、視覺生成到 A/B 測試的自動化實戰</h3>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="news-footer">
+    <div class="news-footer-inner">
+      <span>© 2026 林孝誠 JERRY LIN · AI Agent 應用與自動化工作流架構師</span>
+      <div style="display:flex;gap:18px;flex-wrap:wrap;">
+        <a href="../index.html">返回作品集首頁</a>
+        <a href="index.html">所有最新消息</a>
+        <a href="../faq/index.html">常見問題 30 問</a>
+        <a href="mailto:a65756751@yahoo.com.tw">a65756751@yahoo.com.tw</a>
+      </div>
+    </div>
+    <div class="news-footer-watermark" aria-hidden="true">JERRY LIN</div>
+  </footer>
+  <script src="../chatbot.js?v=20261231032804" data-bot-root="../"></script>
+</body>
+</html>

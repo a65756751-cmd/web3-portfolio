@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Note: Update Sitemap URL to your live GitHub Pages domain once deployed

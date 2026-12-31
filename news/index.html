@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Agent 與自動化工作流專欄：實戰架構 | 林孝誠</title>
+  <meta name="description" content="AI Agent 應用與自動化工作流專家林孝誠（Jerry Lin）原創文章：深入拆解多代理 AI Agent 架構、設計即程式碼全端開發、2026 GEO 自動化 SEO 矩陣與結合 UI/UX 的 AI 落地心法。" />
+  <meta name="author" content="林孝誠 Jerry Lin" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:title" content="最新消息與設計觀點 | 林孝誠 Jerry Lin" />
+  <meta property="og:description" content="9+ 年 UI/UX 系統設計、電商轉換、商業攝影與 AI 自動化工作流實戰分享。" />
+  <meta property="og:image" content="../assets/news/news-3.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../news.css?v=20261231032804" />
+  <link rel="stylesheet" href="../chatbot.css?v=20261231032804" />
+
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "CollectionPage",
+            "name": "AI Agent 與自動化工作流實戰專欄 — 林孝誠 Jerry Lin",
+            "description": "AI Agent 應用與自動化工作流架構師林孝誠（Jerry Lin）原創實戰專欄：涵蓋 AI Agent 多代理編排、設計即程式碼全端交付、2026 GEO 自動化 SEO 矩陣、AI 行銷轉換與精品視覺工作流。",
+            "inLanguage": "zh-Hant",
+            "dateModified": "2026-12-31",
+            "mainEntity": {
+                "@type": "ItemList",
+                "numberOfItems": 5,
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "url": "./ai-agent-workflow-architecture.html",
+                        "name": "企業與個人如何導入 AI Agent？拆解 5 個真正能讓產出倍增的 AI 自動化工作流實戰架構"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "url": "./ai-agent-vibe-coding-prototype.html",
+                        "name": "從概念到上線只要幾天：用 AI Agent 與 Figma 打造「設計即程式碼」的全端自動化交付流程"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "url": "./ai-seo-geo-content-automation.html",
+                        "name": "2026 AI 搜尋（GEO）時代怎麼做自動化內容矩陣？用 AI Agent 建置高 E-E-A-T 的 SEO 獲客系統"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 4,
+                        "url": "./ai-marketing-cro-funnel-workflow.html",
+                        "name": "AI 工作流如何重塑高轉換電商與數位行銷？從競品分析、視覺生成到 A/B 測試的自動化實戰"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 5,
+                        "url": "./ai-visual-art-direction-pipeline.html",
+                        "name": "AI 生成視覺如何避免「廉價 AI 感」？結合商業攝影控光思維的精品級 AI 視覺工作流指南"
+                    }
+                ]
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "首頁",
+                    "item": "../index.html"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "最新消息與設計觀點",
+                    "item": "./index.html"
+                }
+            ]
+        }
+    ]
+}
+  </script>
+</head>
+<body>
+  <header class="news-topbar">
+    <a href="../index.html" class="news-brand" aria-label="返回林孝誠 Jerry Lin 首頁">
+      <svg width="24" height="16" viewBox="0 0 36 24" fill="none" aria-hidden="true">
+        <rect x="1.2" y="1.2" width="33.6" height="21.6" rx="6.5" stroke="#ffffff" stroke-width="1.5" />
+        <rect x="6.5" y="6" width="23" height="12" rx="3.5" stroke="rgba(255,179,102,0.85)" stroke-width="1.2" />
+      </svg>
+      <span>JERRY LIN</span>
+    </a>
+    <nav class="news-nav" aria-label="主要導覽">
+      <a href="../index.html">首頁</a>
+      <a href="../index.html#work">精選作品</a>
+      <a href="index.html" class="active">最新消息</a>
+      <a href="../faq/index.html">常見問題</a>
+      <a href="../index.html#contact" class="news-pill-cta">聯絡合作</a>
+    </nav>
+  </header>
+
+  <main class="news-container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">首頁</a>
+      <span class="sep">/</span>
+      <span aria-current="page">最新消息與設計觀點</span>
+    </nav>
+
+    <header class="news-hero">
+      <div class="news-eyebrow">NEWS &amp; INSIGHTS · AI AGENT 與自動化工作流專欄</div>
+      <h1 class="news-page-title">AI 工作流實戰文章</h1>
+      <p class="news-page-sub">分享如何將 AI Agent 多代理系統、設計即程式碼全端開發、自動化 SEO / GEO 矩陣，結合 9+ 年 UI/UX 與數位轉換底蘊，打造真正能上線變現的高效工作流。</p>
+    </header>
+
+    <section class="news-grid" aria-label="文章列表">
+      <article class="news-card featured">
+        <a href="ai-agent-workflow-architecture.html" class="news-card-media" aria-label="企業與個人如何導入 AI Agent？拆解 5 個真正能讓產出倍增的 AI 自動化工作流實戰架構">
+          <img src="../assets/news/news-3.webp" alt="現代深色工作站展示 AI Agent 多代理任務編排與自動化工作流系統示意圖" width="1280" height="720" decoding="async" loading="eager" fetchpriority="high" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta-row">
+            <span class="news-cat-badge">AI Agent 架構</span>
+            <time datetime="2026-12-30">2026-12-30</time>
+            <span>約 7 分鐘閱讀</span>
+          </div>
+          <h2 class="news-card-title"><a href="ai-agent-workflow-architecture.html">企業與個人如何導入 AI Agent？拆解 5 個真正能讓產出倍增的 AI 自動化工作流實戰架構</a></h2>
+          <p class="news-card-excerpt">還在把 ChatGPT 當作聊天搜尋引擎用？從真實專案拆解「單次提示詞」與「多代理 AI Agent 工作流」的本質差異，公開 5 個可重複執行的自動化架構心法。</p>
+          <a href="ai-agent-workflow-architecture.html" class="news-read-more">閱讀完整文章 <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="news-card">
+        <a href="ai-agent-vibe-coding-prototype.html" class="news-card-media" aria-label="從概念到上線只要幾天：用 AI Agent 與 Figma 打造「設計即程式碼」的全端自動化交付流程">
+          <img src="../assets/news/news-1.webp" alt="深色工作室螢幕展示 AI Agent 輔助介面系統與程式碼同步架構的實景視覺圖" width="1280" height="720" decoding="async" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta-row">
+            <span class="news-cat-badge">AI 全端原型</span>
+            <time datetime="2026-12-26">2026-12-26</time>
+            <span>約 7 分鐘閱讀</span>
+          </div>
+          <h2 class="news-card-title"><a href="ai-agent-vibe-coding-prototype.html">從概念到上線只要幾天：用 AI Agent 與 Figma 打造「設計即程式碼」的全端自動化交付流程</a></h2>
+          <p class="news-card-excerpt">傳統從企劃、切版到接後端動輒數週？公開我如何結合 AI Coding Agent、系統規格拆解與 UI/UX 底蘊，快速獨立打造 TTS 電子書朗讀器、POS 系統與 PHP+SQLite 靜態發布網站。</p>
+          <a href="ai-agent-vibe-coding-prototype.html" class="news-read-more">閱讀完整文章 <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="news-card">
+        <a href="ai-seo-geo-content-automation.html" class="news-card-media" aria-label="2026 AI 搜尋（GEO）時代怎麼做自動化內容矩陣？用 AI Agent 建置高 E-E-A-T 的 SEO 獲客系統">
+          <img src="../assets/news/news-4.webp" alt="深色質感行動裝置呈現 AI 數據進度環與現代化內容成長追蹤介面示意圖" width="1280" height="720" decoding="async" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta-row">
+            <span class="news-cat-badge">AI SEO 與 GEO</span>
+            <time datetime="2026-12-22">2026-12-22</time>
+            <span>約 6 分鐘閱讀</span>
+          </div>
+          <h2 class="news-card-title"><a href="ai-seo-geo-content-automation.html">2026 AI 搜尋（GEO）時代怎麼做自動化內容矩陣？用 AI Agent 建置高 E-E-A-T 的 SEO 獲客系統</a></h2>
+          <p class="news-card-excerpt">Google AI Overviews 改變了搜尋流量遊戲規則！拆解如何用 AI Agent 自動化建置語意 HTML、JSON-LD 結構化資料、30 問知識庫與 WebP 測速優化，打造會自己獲客的官網引擎。</p>
+          <a href="ai-seo-geo-content-automation.html" class="news-read-more">閱讀完整文章 <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="news-card">
+        <a href="ai-marketing-cro-funnel-workflow.html" class="news-card-media" aria-label="AI 工作流如何重塑高轉換電商與數位行銷？從競品分析、視覺生成到 A/B 測試的自動化實戰">
+          <img src="../assets/news/news-2.webp" alt="暗黑科技感高端居家健身器材商業視覺與電商轉換場景光影示意圖" width="1280" height="720" decoding="async" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta-row">
+            <span class="news-cat-badge">AI 行銷與轉換</span>
+            <time datetime="2026-12-18">2026-12-18</time>
+            <span>約 6 分鐘閱讀</span>
+          </div>
+          <h2 class="news-card-title"><a href="ai-marketing-cro-funnel-workflow.html">AI 工作流如何重塑高轉換電商與數位行銷？從競品分析、視覺生成到 A/B 測試的自動化實戰</a></h2>
+          <p class="news-card-excerpt">把 9+ 年高單價電商長頁（Bowflex / Recoil）與 Meta/GA 投放經驗注入 AI 自動化工作流：拆解如何倍速產出直擊痛點的銷售漏斗與高點擊廣告變體。</p>
+          <a href="ai-marketing-cro-funnel-workflow.html" class="news-read-more">閱讀完整文章 <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="news-card">
+        <a href="ai-visual-art-direction-pipeline.html" class="news-card-media" aria-label="AI 生成視覺如何避免「廉價 AI 感」？結合商業攝影控光思維的精品級 AI 視覺工作流指南">
+          <img src="../assets/news/news-5.webp" alt="暗調石材與原木材質襯托的琥珀色精品眼鏡商業攝影控光視覺示範圖" width="1280" height="720" decoding="async" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta-row">
+            <span class="news-cat-badge">AI 視覺工作流</span>
+            <time datetime="2026-12-12">2026-12-12</time>
+            <span>約 6 分鐘閱讀</span>
+          </div>
+          <h2 class="news-card-title"><a href="ai-visual-art-direction-pipeline.html">AI 生成視覺如何避免「廉價 AI 感」？結合商業攝影控光思維的精品級 AI 視覺工作流指南</a></h2>
+          <p class="news-card-excerpt">為什麼同樣用 AI 生圖，有人做出來像塑膠感圖庫，有人卻能直接當精品品牌主視覺？結合 5 年精品眼鏡棚拍控光底蘊，公開打造高質感 AI 視覺工作流的 4 大關鍵。</p>
+          <a href="ai-visual-art-direction-pipeline.html" class="news-read-more">閱讀完整文章 <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="news-footer">
+    <div class="news-footer-inner">
+      <span>© 2026 林孝誠 JERRY LIN · AI Agent 應用與自動化工作流架構師</span>
+      <div style="display:flex;gap:18px;flex-wrap:wrap;">
+        <a href="../index.html">返回作品集首頁</a>
+        <a href="index.html">所有最新消息</a>
+        <a href="../faq/index.html">常見問題 30 問</a>
+        <a href="mailto:a65756751@yahoo.com.tw">a65756751@yahoo.com.tw</a>
+      </div>
+    </div>
+    <div class="news-footer-watermark" aria-hidden="true">JERRY LIN</div>
+  </footer>
+  <script src="../chatbot.js?v=20261231032804" data-bot-root="../"></script>
+</body>
+</html>

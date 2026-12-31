@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Agent 與工作流常見問題 30 問：導入與合作 | 林孝誠</title>
+  <meta name="description" content="針對企業主管、人資、產品團隊與品牌主整理的 30 大常見問題：涵蓋 AI Agent 多代理編排、自動化工作流導入、AI 全端原型開發、資安版權、以及 UI/UX 與數位轉換加值。" />
+  <meta name="author" content="林孝誠 Jerry Lin" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:title" content="常見問題 30 問 | 林孝誠 Jerry Lin — 資深 UI/UX 設計師" />
+  <meta property="og:description" content="完整解答合作報價、UI/UX 工程協作、高轉換電商攝影、面試作品導覽與 AI 設計工作流 30 大疑問。" />
+  <meta property="og:image" content="../assets/uploads/portrait_custom.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../news.css?v=20261231032804" />
+  <link rel="stylesheet" href="../chatbot.css?v=20261231032804" />
+
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "FAQPage",
+            "name": "AI Agent 與工作流常見問題 30 問 — 林孝誠 Jerry Lin",
+            "description": "完整彙整企業主管、人資、PM 與品牌主最常詢問的 30 大問題：涵蓋 AI Agent 多代理編排、自動化工作流導入、AI 全端原型開發、資安版權，以及 UI/UX 與行銷轉換加值。",
+            "inLanguage": "zh-Hant",
+            "dateModified": "2026-12-31",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "林孝誠（Jerry Lin）目前的核心定位是什麼？為什麼主打 AI Agent 與 AI 工作流？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "我的核心定位是「AI Agent 應用與自動化工作流架構師」，並以過去 9+ 年累積的 UI/UX 系統設計與數位行銷轉換作為輔助護城河。相較於只會下單一指令的 Prompt 玩家，我能把需求拆解成多步驟自動化管線，並用資深產品與行銷眼光確保最終產出可直接上線創造商業價值。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "「AI Agent 工作流」跟一般日常用 ChatGPT 聊天問答有什麼本質差別？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "一般聊天是單次問答、每次重來且品質不穩；AI Agent 工作流則是把任務拆成「資料輸入 → 規則約束 → 工具執行（寫程式、讀寫資料庫、圖片壓縮、瀏覽器測試）→ 品質驗收」的標準化管線，能跨步驟自動推進並穩定複製交付成果。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "你主要整合哪些 AI 模型與工具來打造自動化工作流？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "依任務特性進行多模型混搭：以 Claude 與 ChatGPT 處理架構規劃、程式碼與長文邏輯；以 Gemini 處理多模態分析與視覺理解；搭配圖像生成模型、Figma AI、自動化腳本（PHP / JS / Python）與瀏覽器自動化驗證工具，讓每個模型發揮最強項。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "如何避免 AI Agent 在長流程中出現「幻覺」或偏離商業需求？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "透過三層防護機制控制品質：1. 建立結構化事實庫（Ground Truth），明確禁止 AI 編造經歷或數據；2. 將大任務切分為小步驟，每步皆有自動程式檢查（如語法 lint、JSON 解析驗證）；3. 在核心決策與最終發布前保留人機協作（Human-in-the-Loop）把關。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "中小企業或個人品牌資源有限，也適合導入 AI Agent 工作流嗎？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "非常適合，甚至比大型企業見效更快。中小企業最缺跨職能人力，透過輕量化的 AI 工作流（例如本地化 CMS 發布、自動化 SEO 內容管線、快速活動頁與社群視覺生成），只需極低工具訂閱成本就能讓 1–2 人發揮過去 5 人團隊的產能。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "你的電機修課背景與丙級工業配線證照，對設計 AI Agent 工作流有什麼實際幫助？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "工業配線與電機工程訓練的是「系統迴路、條件分支、狀態防呆與故障排查」邏輯。設計 AI Agent 工作流本質上就是在接一套軟體迴路：定義輸入訊號、條件判斷、錯誤回退（Fallback）與驗證節點，這讓我能以工程級嚴謹度管理 AI 流程，而不是憑感覺試錯。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "導入 AI Agent 工作流通常需要經過哪四個階段？企業團隊好上手嗎？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "依循四階段導入架構：01 盤點高耗時重複痛點與 KPI → 02 建立多代理 AI Agent 編排規則與資安界線 → 03 AI 加速原型／內容落地並由 UI/UX 品管把關 → 04 接上 GA 與成效指標迭代。所有規則都會文件化，讓非工程背景的團隊成員也能照表操作。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "企業導入 AI 工具時最擔心機密外洩與版權問題，你如何建立資安防護界線？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "嚴格落實「去識別化」與「分層授權」原則：客戶未公開財報、真實個資與 NDA 機密絕不直接餵給公開訓練模型，敏感作業優先採用本地部署模型（如本地語音／本地資料庫）或企業零保留 API；商業視覺與品牌核心皆經人工審核與原創精修，確保合法商用。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "如何用 AI Agent 建置符合 2026 Google E-E-A-T 與 AI Overviews（GEO）的自動化內容矩陣？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "關鍵是「真實事實庫＋自動技術封裝」：由人類先提供真實案例、數據與觀點，交由 AI Agent 依搜尋意圖產出結構化專文與 FAQ，並透過發布腳本自動生成語意 HTML、JSON-LD（BlogPosting / FAQPage）、Sitemap、圖片 Alt 與站內內部連結網。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "導入 AI 視覺工作流後，要怎麼避免產出充滿塑膠感的「廉價 AI 圖」？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "關鍵在於以真實商業攝影的「藝術指導（Art Direction）」指揮 AI：明確定義柔光箱光位、黑卡吸光、材質微距與固定品牌色票，並對實際商品主體採實拍合成或人工精修，最後再以自動 WebP 管線壓縮交付，即可兼顧高級感與載入速度。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "如果公司現有設計或行銷人員對 AI 不熟，你能協助做團隊導入與流程標準化嗎？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "可以。我曾擔任 8 人團隊組長，也曾獨立撰寫策略教材向董事長與 8 位高階主管簡報，非常擅長把複雜的 AI 工具流程轉譯成團隊看得懂的 SOP、共用 Prompt 模板與一鍵執行腳本，幫助既有同仁平滑升級產能。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "AI 自動化工作流上線後，要如何衡量它是否真的為公司帶來 ROI？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "會在導入前先設定三類可量化指標：1. 產出時程縮短比例（例如上線週期從數週縮至數日）；2. 人工返工與溝通次數下降；3. 對外商業指標（如 GA 流量、核心網頁速度 Core Web Vitals、廣告 CTR 或線索諮詢轉換率），確保自動化真正反映在營運成效上。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "你實際用 AI Agent 打造過哪些可運作的產品、工具或自動化系統？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "包含您現在瀏覽的整座個人網站（PHP 8 + SQLite 後台一鍵發布純靜態 SEO 網站與 WebP 壓縮管線），以及先前透過 AI Agent 實戰打造的「聲閱電子書朗讀器（TTS）」、「本地免費 AI 語音生成 App」、「ContextSub Chrome 擴充套件」、「50嵐 POS 點單原型」與多款商業文案／旅遊／健康 App 原型。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "你這個作品集網站本身的技術架構，如何體現 AI Agent 工作流與效能優化？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "採用「本地 PHP 8 + SQLite CMS → 一鍵發布純靜態前台（public-site）」的零主機費安全架構：前台整合 WebGL 互動光影、WebGL2 28×28 布料網格圖片捲動變形與即時 Web Audio 音效；發布器自動生成 8 頁語意 HTML、JSON-LD、Sitemap，並透過自動 WebP 腳本將圖片總體積大幅瘦身 73%。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "用 AI Agent 打造產品 MVP，從討論需求到產出可點擊互動原型大約需要多久？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "視功能複雜度而定：單一核心流程或工具型網頁原型通常 3–5 個工作天即可交付可實際操作、含基本資料存取的互動版本；若是包含後台管理、SEO 內容矩陣與多語系的完整品牌網站，約 1–3 週即可完成上線與跨裝置驗證。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "用 AI 加速產出的前端程式碼與設計規範，正式工程團隊接手好維護嗎？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "好維護。因為我本身具備 HTML/CSS/JS 基礎與 Figma Design Tokens 觀念，會要求 AI Agent 遵守語意化 CSS 變數、模組化元件切分與乾淨檔案結構，不堆疊凌亂的內聯樣式或無用套件，讓工程團隊可直接平滑銜接進正式專案。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "為什麼你會特別開發「本地端免費語音生成」與「聲閱電子書朗讀器」這類本地 AI 工具？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "許多使用者與企業面臨雲端 API 月費高昂、隱私外洩與離線無法使用的痛點。透過 AI Agent 協作開發本地端執行工具，能驗證「零雲端月費、資料留在本地、同時維持精緻流暢 UI 體驗」的產品可行性，這也是我解決實務痛點的一貫思維。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "AI 寫好的網站或應用，如何確保手機版（RWD）與跨瀏覽器不會破版？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "我的工作流強制納入「自動化瀏覽器實機檢核」：每次改動後都會在 1440×900 桌機與 390×844 手機視口實測水平溢出檢查、導覽列防折行、圖片 HTTP 200 載入、按鈕互動與零 Console 錯誤，確保交付即為上線品質。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "你的 UI/UX 與數位行銷背景，在 AI Agent 專案中扮演什麼關鍵角色？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "這是避免「廉價 AI 感」的最大關鍵。許多純技術打造的 AI 應用或網頁介面混亂、沒有說服力；我的 9+ 年 UI/UX 設計系統與 Meta/GA 商業轉換底蘊，能確保 AI 生成的介面符合人因直覺、視覺高級，且文案與結構直接對準點擊率與轉換率。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "除了 AI 工作流本身，也能一併承接網站改版、SEO/GEO 內容矩陣或電商視覺優化嗎？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "完全可以。正因為結合了 AI 自動化管線與原本的 UI/UX、行銷轉換專長，我可以一站式交付「品牌網站＋自動靜態發布後台＋Google E-E-A-T / GEO 專文與 30 問知識庫＋WebP 速度優化」，交付速度遠勝傳統接案流程。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "在 AI 加速開發的時代，Figma Design System 還需要建嗎？你會怎麼搭配使用？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "依然需要，但角色從「手繪每張靜態頁」升級為「定義單一設計真理（Design Tokens 與核心元件規格）」。先用輕量 Figma Tokens 鎖定品牌色彩、字級與關鍵元件規則，再交由 AI Coding Agent 依此規範批量生成頁面，速度與一致性可以同時兼得。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "過去的高單價電商（Bowflex / Recoil）與精品眼鏡行銷經驗，如何轉化為 AI 時代優勢？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "這些真實商戰讓我深刻理解高客單買家的猶豫點、信任證據佈局與廣告 A/B 測試邏輯。現在我把這套經驗封裝成 AI 銷售頁與廣告素材生成框架，讓 AI 產出的電商內容天生具備說服力，而不只是華麗空洞的形容詞。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "如果有實體商品需要真實拍攝，也能結合商業攝影與 AI 後製／情境擴展嗎？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "可以。具備近 5 年高反光精品眼鏡（如 ROAV）棚拍控光與精修實戰，最推薦「真實商品棚拍保留本體細節 × AI 工作流高效生成多元季節情境與社群廣告尺寸」的混合模式，大幅壓低反覆搭景的拍攝預算。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "對於多語系（中／英／越）與遊戲化留存產品，AI 工作流能帶來什麼效率突破？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "過往在跨國遊戲平台與 Ginipad 教育科技累積了多語系介面與遊戲化簽到實戰。結合 AI 工作流後，從多語系文案在地化、字數膨脹版面測試到任務文案變體都能自動化處理，大幅縮短跨區域活動與功能上線的準備週期。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "目前開放哪些合作模式？AI 工作流全職職缺、企業導入顧問或專案外包都可以嗎？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "皆開放！包含 AI Agent 應用工程／AI 工作流架構師／AI Product Builder 全職職缺、企業設計與行銷團隊的 AI 自動化導入顧問，以及高效率 MVP 原型與自動化網站建置專案，不限地區，全面支援遠端與跨區彈性協作。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "在帶領 8 人團隊與向高階主管提案上，你具備哪些跨部門推動經驗？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "曾擔任 8 人 UI/UX 專案組長統籌交付里程碑，並曾獨立撰寫策略教材向董事長與 8 位高階主管簡報數位行銷決策影響力。這份經驗讓我在推動企業 AI 轉型時，能同時跟工程師談技術邏輯、跟設計師談品質規範、也能跟老闆談商業 ROI。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "如果安排面試，可以現場展示你的 AI Agent 工作流與實際打造過的專案嗎？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "非常歡迎！面試時我可以直接現場演示（Live Demo）我如何編排 AI Agent、即時維護這座 PHP+SQLite 靜態發布網站、以及展示聲閱電子書朗讀器、語音工具與過去 9+ 年的商業實戰案例，讓貴團隊直接看到真實的思考與執行過程。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "AI 工作流顧問或自動化專案的費用與時程會怎麼評估？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "會依據導入範圍（例如單一內容／SEO 自動化管線、客製化網站＋後台建置、或團隊工作流顧問與訓練）進行透明拆項報價與里程碑排期。由於運用 AI 加速執行，同樣品質下交付週期通常比傳統流程縮短一半以上。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "聯絡洽談前，建議先準備哪些資訊能讓第一次對談就切中重點？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "若是企業導入或專案合作，建議簡述：目前最耗時的工作瓶頸、預期達成的商業目標與上線時程；若是全職面試邀約，歡迎附上職缺說明（JD）與團隊目前導入 AI 的階段，讓我能預先準備最對題的實戰案例與演示。"
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "如何快速檢視完整履歷、討論 AI 導入需求或安排面試？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "可直接在本頁下載「林孝誠履歷表 PDF」與「精選作品集 PDF」，或點選頁首「聯絡合作」寄信至 a65756751@yahoo.com.tw（點擊信箱即自動複製）。歡迎提供您的團隊痛點或職缺說明（JD），通常於 24 小時內親自回覆。"
+                    }
+                }
+            ]
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "首頁",
+                    "item": "../index.html"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "常見問題 30 問",
+                    "item": "./index.html"
+                }
+            ]
+        }
+    ]
+}
+  </script>
+</head>
+<body>
+  <header class="news-topbar">
+    <a href="../index.html" class="news-brand" aria-label="返回林孝誠 Jerry Lin 首頁">
+      <svg width="24" height="16" viewBox="0 0 36 24" fill="none" aria-hidden="true">
+        <rect x="1.2" y="1.2" width="33.6" height="21.6" rx="6.5" stroke="#ffffff" stroke-width="1.5" />
+        <rect x="6.5" y="6" width="23" height="12" rx="3.5" stroke="rgba(255,179,102,0.85)" stroke-width="1.2" />
+      </svg>
+      <span>JERRY LIN</span>
+    </a>
+    <nav class="news-nav" aria-label="主要導覽">
+      <a href="../index.html">首頁</a>
+      <a href="../index.html#work">精選作品</a>
+      <a href="../news/index.html">最新消息</a>
+      <a href="index.html" class="active">常見問題</a>
+      <a href="../index.html#contact" class="news-pill-cta">聯絡合作</a>
+    </nav>
+  </header>
+
+  <main class="news-container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">首頁</a>
+      <span class="sep">/</span>
+      <span aria-current="page">常見問題 30 問</span>
+    </nav>
+
+    <header class="news-hero">
+      <div class="news-eyebrow">FAQ KNOWLEDGE HUB · AI AGENT 與工作流 30 問</div>
+      <h1 class="news-page-title">常見問題 30 問</h1>
+      <p class="news-page-sub">依照<strong>企業決策者、人資與產品／行銷團隊</strong>導入 AI 時最關心的實務議題，系統整理 5 大主題共 30 題完整解答，並標記同步呈現於首頁的 TOP 10 核心問題。</p>
+
+      <div class="faq-stats-bar">
+        <div class="faq-stat-pill"><strong>30</strong> AI 工作流實戰問答</div>
+        <div class="faq-stat-pill"><strong>TOP 10</strong> 同步精選於首頁</div>
+        <div class="faq-stat-pill"><strong>5 大分類</strong> AI Agent 主軸 × 設計行銷加值</div>
+      </div>
+    </header>
+
+    <section class="faq-controls" aria-label="篩選與搜尋常見問題">
+      <div class="faq-search-row">
+        <label for="faqSearchInput" class="sr-only">搜尋常見問題關鍵字</label>
+        <input type="search" id="faqSearchInput" class="faq-search-input" placeholder="輸入關鍵字快速搜尋，例如：AI Agent、工作流、資安、原型、SEO、UI/UX、報價..." autocomplete="off" />
+        <button type="button" id="faqToggleAllBtn" class="faq-action-btn">全部展開</button>
+      </div>
+
+      <div class="faq-filter-bar" id="faqFilterBar" role="tablist" aria-label="問題分類篩選">
+        <button type="button" class="faq-filter-pill active" data-cat="all">全部 30 問</button>
+        <button type="button" class="faq-filter-pill" data-cat="top10">TOP 10 熱門必問</button>
+        <button type="button" class="faq-filter-pill" data-cat="ai_agent">AI Agent 與多代理編排</button>
+        <button type="button" class="faq-filter-pill" data-cat="workflow">AI 自動化工作流導入</button>
+        <button type="button" class="faq-filter-pill" data-cat="prototype">AI 全端原型與實作</button>
+        <button type="button" class="faq-filter-pill" data-cat="ux_growth">UI/UX 與行銷轉換加值</button>
+        <button type="button" class="faq-filter-pill" data-cat="collab_career">企業合作與求職面試</button>
+      </div>
+
+      <div class="faq-result-meta">
+        <span>目前顯示 <strong id="faqVisibleCount">30</strong> / 30 題</span>
+        <a href="../index.html#faq">返回首頁十大常見問題 →</a>
+      </div>
+    </section>
+
+    <section class="faq-hub-list" id="faqHubList" aria-label="常見問題列表">
+      <article class="faq-hub-card open" id="q01" data-cat="ai_agent" data-top10="1" data-search="林孝誠（jerry lin）目前的核心定位是什麼？為什麼主打 ai agent 與 ai 工作流？ 我的核心定位是「ai agent 應用與自動化工作流架構師」，並以過去 9+ 年累積的 ui/ux 系統設計與數位行銷轉換作為輔助護城河。相較於只會下單一指令的 prompt 玩家，我能把需求拆解成多步驟自動化管線，並用資深產品與行銷眼光確保最終產出可直接上線創造商業價值。 ai agent 與多代理編排 企業主 / 人資 / 技術主管">
+        <button type="button" class="faq-hub-trigger" aria-expanded="true">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q01</span>
+              <span class="news-cat-badge">AI Agent 與多代理編排</span>
+              <span class="faq-audience-tag">受眾：企業主 / 人資 / 技術主管</span>
+              <span class="faq-top-badge">★ TOP 1 熱門必問</span>
+            </div>
+            <h2 class="faq-hub-q">林孝誠（Jerry Lin）目前的核心定位是什麼？為什麼主打 AI Agent 與 AI 工作流？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">我的核心定位是<strong>「AI Agent 應用與自動化工作流架構師」</strong>，並以 9+ 年累積的 UI/UX 系統設計與數位行銷轉換作為輔助護城河。相較於單次對話抽卡，我能把商業需求拆解成可重複執行的多步驟自動化管線，並確保最終產出具備商業級美感與轉換力。歡迎瀏覽<a href="../index.html#about">核心定位</a>與<a href="../index.html#methodology">四階段 AI 交付架構</a>。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card open" id="q02" data-cat="ai_agent" data-top10="1" data-search="「ai agent 工作流」跟一般日常用 chatgpt 聊天問答有什麼本質差別？ 一般聊天是單次問答、每次重來且品質不穩；ai agent 工作流則是把任務拆成「資料輸入 → 規則約束 → 工具執行（寫程式、讀寫資料庫、圖片壓縮、瀏覽器測試）→ 品質驗收」的標準化管線，能跨步驟自動推進並穩定複製交付成果。 ai agent 與多代理編排 企業主管 / pm">
+        <button type="button" class="faq-hub-trigger" aria-expanded="true">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q02</span>
+              <span class="news-cat-badge">AI Agent 與多代理編排</span>
+              <span class="faq-audience-tag">受眾：企業主管 / PM</span>
+              <span class="faq-top-badge">★ TOP 2 熱門必問</span>
+            </div>
+            <h2 class="faq-hub-q">「AI Agent 工作流」跟一般日常用 ChatGPT 聊天問答有什麼本質差別？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">一般聊天是單次問答、結果難以複製；<strong>AI Agent 工作流</strong>則是將任務拆解為「結構化輸入 → 規則約束 → 自動化工具調用（寫程式、操作資料庫、圖片轉 WebP、瀏覽器驗收）→ 人機品管」的標準管線。深度拆解請閱讀：<a href="../news/ai-agent-workflow-architecture.html">《拆解 5 個真正能讓產出倍增的 AI 自動化工作流實戰架構》</a>。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card open" id="q03" data-cat="ai_agent" data-top10="1" data-search="你主要整合哪些 ai 模型與工具來打造自動化工作流？ 依任務特性進行多模型混搭：以 claude 與 chatgpt 處理架構規劃、程式碼與長文邏輯；以 gemini 處理多模態分析與視覺理解；搭配圖像生成模型、figma ai、自動化腳本（php / js / python）與瀏覽器自動化驗證工具，讓每個模型發揮最強項。 ai agent 與多代理編排 cto / 產品主管">
+        <button type="button" class="faq-hub-trigger" aria-expanded="true">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q03</span>
+              <span class="news-cat-badge">AI Agent 與多代理編排</span>
+              <span class="faq-audience-tag">受眾：CTO / 產品主管</span>
+              <span class="faq-top-badge">★ TOP 8 熱門必問</span>
+            </div>
+            <h2 class="faq-hub-q">你主要整合哪些 AI 模型與工具來打造自動化工作流？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">採取<strong>多模型任務路由（Multi-Model Routing）</strong>：以 Claude / ChatGPT 處理架構推理、程式碼與結構化輸出；以 Gemini 進行多模態分析與圖片判讀；串接圖像生成、Figma AI、PHP / JS / Python 自動化腳本與瀏覽器自動 QA，讓每個節點都發揮最高性價比。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q04" data-cat="ai_agent" data-top10="0" data-search="如何避免 ai agent 在長流程中出現「幻覺」或偏離商業需求？ 透過三層防護機制控制品質：1. 建立結構化事實庫（ground truth），明確禁止 ai 編造經歷或數據；2. 將大任務切分為小步驟，每步皆有自動程式檢查（如語法 lint、json 解析驗證）；3. 在核心決策與最終發布前保留人機協作（human-in-the-loop）把關。 ai agent 與多代理編排 技術主管 / 工程師">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q04</span>
+              <span class="news-cat-badge">AI Agent 與多代理編排</span>
+              <span class="faq-audience-tag">受眾：技術主管 / 工程師</span>
+              
+            </div>
+            <h2 class="faq-hub-q">如何避免 AI Agent 在長流程中出現「幻覺」或偏離商業需求？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">採三層防呆機制：① <strong>單一事實來源（Ground Truth）</strong>禁止編造資訊；② <strong>小步驗證迴圈</strong>，每步搭配自動語法檢查、Schema 驗證與瀏覽器實測；③ <strong>Human-in-the-Loop 關鍵審核</strong>，把商業決策與視覺品質牢牢掌握在人類手中。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q05" data-cat="ai_agent" data-top10="0" data-search="中小企業或個人品牌資源有限，也適合導入 ai agent 工作流嗎？ 非常適合，甚至比大型企業見效更快。中小企業最缺跨職能人力，透過輕量化的 ai 工作流（例如本地化 cms 發布、自動化 seo 內容管線、快速活動頁與社群視覺生成），只需極低工具訂閱成本就能讓 1–2 人發揮過去 5 人團隊的產能。 ai agent 與多代理編排 企業主 / 營運主管">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q05</span>
+              <span class="news-cat-badge">AI Agent 與多代理編排</span>
+              <span class="faq-audience-tag">受眾：企業主 / 營運主管</span>
+              
+            </div>
+            <h2 class="faq-hub-q">中小企業或個人品牌資源有限，也適合導入 AI Agent 工作流嗎？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">非常適合！中小企業決策快、包袱小，透過輕量級 AI Agent 管線（如<strong>本地 SQLite CMS 一鍵靜態發布、SEO 專文與 FAQ 知識庫、商業視覺生成</strong>），就能以極低成本讓小團隊創造跨部門級的產出規模。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q06" data-cat="ai_agent" data-top10="0" data-search="你的電機修課背景與丙級工業配線證照，對設計 ai agent 工作流有什麼實際幫助？ 工業配線與電機工程訓練的是「系統迴路、條件分支、狀態防呆與故障排查」邏輯。設計 ai agent 工作流本質上就是在接一套軟體迴路：定義輸入訊號、條件判斷、錯誤回退（fallback）與驗證節點，這讓我能以工程級嚴謹度管理 ai 流程，而不是憑感覺試錯。 ai agent 與多代理編排 設計主管 / 技術訪客">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q06</span>
+              <span class="news-cat-badge">AI Agent 與多代理編排</span>
+              <span class="faq-audience-tag">受眾：設計主管 / 技術訪客</span>
+              
+            </div>
+            <h2 class="faq-hub-q">你的電機修課背景與丙級工業配線證照，對設計 AI Agent 工作流有什麼實際幫助？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">工業配線與電機基礎鍛鍊出的<strong>「迴路邏輯、狀態防呆與除錯思維」</strong>，正好對應 AI Agent 的節點編排、條件分支與失敗回退機制，讓我能設計出穩定、可維護、不靠運氣的自動化管線。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q07" data-cat="workflow" data-top10="1" data-search="導入 ai agent 工作流通常需要經過哪四個階段？企業團隊好上手嗎？ 依循四階段導入架構：01 盤點高耗時重複痛點與 kpi → 02 建立多代理 ai agent 編排規則與資安界線 → 03 ai 加速原型／內容落地並由 ui/ux 品管把關 → 04 接上 ga 與成效指標迭代。所有規則都會文件化，讓非工程背景的團隊成員也能照表操作。 ai 自動化工作流導入 企業主管 / pm">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q07</span>
+              <span class="news-cat-badge">AI 自動化工作流導入</span>
+              <span class="faq-audience-tag">受眾：企業主管 / PM</span>
+              <span class="faq-top-badge">★ TOP 6 熱門必問</span>
+            </div>
+            <h2 class="faq-hub-q">導入 AI Agent 工作流通常需要經過哪四個階段？企業團隊好上手嗎？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">依循透明的<a href="../index.html#methodology">四階段 AI 導入架構</a>：<strong>① 盤點高耗時痛點與 KPI → ② 編排多代理規則與資安紅線 → ③ AI 加速落地 × UI/UX 品管 → ④ 數據閉環迭代</strong>。所有規範與範本都會完整文件化，非工程背景夥伴也能順利接手。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q08" data-cat="workflow" data-top10="1" data-search="企業導入 ai 工具時最擔心機密外洩與版權問題，你如何建立資安防護界線？ 嚴格落實「去識別化」與「分層授權」原則：客戶未公開財報、真實個資與 nda 機密絕不直接餵給公開訓練模型，敏感作業優先採用本地部署模型（如本地語音／本地資料庫）或企業零保留 api；商業視覺與品牌核心皆經人工審核與原創精修，確保合法商用。 ai 自動化工作流導入 企業主 / 法務與資安">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q08</span>
+              <span class="news-cat-badge">AI 自動化工作流導入</span>
+              <span class="faq-audience-tag">受眾：企業主 / 法務與資安</span>
+              <span class="faq-top-badge">★ TOP 7 熱門必問</span>
+            </div>
+            <h2 class="faq-hub-q">企業導入 AI 工具時最擔心機密外洩與版權問題，你如何建立資安防護界線？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">嚴格執行兩大紅線：① <strong>資料隔離</strong>：NDA 機密與真實會員個資絕不輸入公開訓練模型，敏感流程採本地化工具（如本地 SQLite / 本地語音處理）或零資料保留企業 API；② <strong>版權合規</strong>：所有對外視覺與品牌資產皆經原創指導與人工精修。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q09" data-cat="workflow" data-top10="0" data-search="如何用 ai agent 建置符合 2026 google e-e-a-t 與 ai overviews（geo）的自動化內容矩陣？ 關鍵是「真實事實庫＋自動技術封裝」：由人類先提供真實案例、數據與觀點，交由 ai agent 依搜尋意圖產出結構化專文與 faq，並透過發布腳本自動生成語意 html、json-ld（blogposting / faqpage）、sitemap、圖片 alt 與站內內部連結網。 ai 自動化工作流導入 行銷主管 / seo 負責人">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q09</span>
+              <span class="news-cat-badge">AI 自動化工作流導入</span>
+              <span class="faq-audience-tag">受眾：行銷主管 / SEO 負責人</span>
+              
+            </div>
+            <h2 class="faq-hub-q">如何用 AI Agent 建置符合 2026 Google E-E-A-T 與 AI Overviews（GEO）的自動化內容矩陣？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">將真實專案事實庫結合靜態發布腳本，讓 AI Agent 自動處理語意 HTML、多節點 JSON-LD、<code>sitemap.xml</code>、圖片 Alt 與站內互連網，同時保留真人專家觀點。完整做法見：<a href="../news/ai-seo-geo-content-automation.html">《2026 GEO 自動化 SEO 獲客系統實戰》</a>。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q10" data-cat="workflow" data-top10="0" data-search="導入 ai 視覺工作流後，要怎麼避免產出充滿塑膠感的「廉價 ai 圖」？ 關鍵在於以真實商業攝影的「藝術指導（art direction）」指揮 ai：明確定義柔光箱光位、黑卡吸光、材質微距與固定品牌色票，並對實際商品主體採實拍合成或人工精修，最後再以自動 webp 管線壓縮交付，即可兼顧高級感與載入速度。 ai 自動化工作流導入 行銷團隊 / 設計主管">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q10</span>
+              <span class="news-cat-badge">AI 自動化工作流導入</span>
+              <span class="faq-audience-tag">受眾：行銷團隊 / 設計主管</span>
+              
+            </div>
+            <h2 class="faq-hub-q">導入 AI 視覺工作流後，要怎麼避免產出充滿塑膠感的「廉價 AI 圖」？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">運用真實商業攝影的<strong>控光術語（光比、柔光方向、黑卡吸光）與固定品牌色票規範</strong>指導 AI，再搭配人工精修與自動 WebP 壓縮。詳細心法請見：<a href="../news/ai-visual-art-direction-pipeline.html">《結合商業攝影控光思維的精品級 AI 視覺工作流》</a>。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q11" data-cat="workflow" data-top10="0" data-search="如果公司現有設計或行銷人員對 ai 不熟，你能協助做團隊導入與流程標準化嗎？ 可以。我曾擔任 8 人團隊組長，也曾獨立撰寫策略教材向董事長與 8 位高階主管簡報，非常擅長把複雜的 ai 工具流程轉譯成團隊看得懂的 sop、共用 prompt 模板與一鍵執行腳本，幫助既有同仁平滑升級產能。 ai 自動化工作流導入 企業人資 / 部門主管">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q11</span>
+              <span class="news-cat-badge">AI 自動化工作流導入</span>
+              <span class="faq-audience-tag">受眾：企業人資 / 部門主管</span>
+              
+            </div>
+            <h2 class="faq-hub-q">如果公司現有設計或行銷人員對 AI 不熟，你能協助做團隊導入與流程標準化嗎？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">可以。憑藉過往帶領 <strong>8 人團隊</strong>及製作<strong>高階主管策略簡報教材</strong>的經驗，我能將複雜的 AI Agent 流程轉化為清楚的 SOP、提示詞規範與自動化範本，協助團隊快速落地並真正用起來。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q12" data-cat="workflow" data-top10="0" data-search="ai 自動化工作流上線後，要如何衡量它是否真的為公司帶來 roi？ 會在導入前先設定三類可量化指標：1. 產出時程縮短比例（例如上線週期從數週縮至數日）；2. 人工返工與溝通次數下降；3. 對外商業指標（如 ga 流量、核心網頁速度 core web vitals、廣告 ctr 或線索諮詢轉換率），確保自動化真正反映在營運成效上。 ai 自動化工作流導入 產品經理 / 營運團隊">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q12</span>
+              <span class="news-cat-badge">AI 自動化工作流導入</span>
+              <span class="faq-audience-tag">受眾：產品經理 / 營運團隊</span>
+              
+            </div>
+            <h2 class="faq-hub-q">AI 自動化工作流上線後，要如何衡量它是否真的為公司帶來 ROI？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">導入前即綁定明確成效指標：包含<strong>交付時程壓縮比、人工返工減少率</strong>，以及實際對外的 <strong>GA 流量、Core Web Vitals 測速與諮詢／下單轉換率</strong>，讓每一項 AI 自動化投資都能被量化檢驗。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q13" data-cat="prototype" data-top10="1" data-search="你實際用 ai agent 打造過哪些可運作的產品、工具或自動化系統？ 包含您現在瀏覽的整座個人網站（php 8 + sqlite 後台一鍵發布純靜態 seo 網站與 webp 壓縮管線），以及先前透過 ai agent 實戰打造的「聲閱電子書朗讀器（tts）」、「本地免費 ai 語音生成 app」、「contextsub chrome 擴充套件」、「50嵐 pos 點單原型」與多款商業文案／旅遊／健康 app 原型。 ai 全端原型與實作 hr / 產品主管 / 企業主">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q13</span>
+              <span class="news-cat-badge">AI 全端原型與實作</span>
+              <span class="faq-audience-tag">受眾：HR / 產品主管 / 企業主</span>
+              <span class="faq-top-badge">★ TOP 3 熱門必問</span>
+            </div>
+            <h2 class="faq-hub-q">你實際用 AI Agent 打造過哪些可運作的產品、工具或自動化系統？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">包含您正在瀏覽的這座網站（<strong>PHP 8 + SQLite 動態後台 → 一鍵發布純靜態 SEO 站＋自動 WebP 壓縮</strong>），以及透過 AI Agent 獨立實作的<strong>聲閱電子書朗讀器（TTS）、本地免費語音生成 App、ContextSub Chrome 外掛、50嵐 POS 點單原型</strong>，以及商業文案／健康顧問／旅遊規劃等多款工具原型。詳見：<a href="../news/ai-agent-vibe-coding-prototype.html">《設計即程式碼全端自動化交付流程》</a>。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q14" data-cat="prototype" data-top10="0" data-search="你這個作品集網站本身的技術架構，如何體現 ai agent 工作流與效能優化？ 採用「本地 php 8 + sqlite cms → 一鍵發布純靜態前台（public-site）」的零主機費安全架構：前台整合 webgl 互動光影、webgl2 28×28 布料網格圖片捲動變形與即時 web audio 音效；發布器自動生成 8 頁語意 html、json-ld、sitemap，並透過自動 webp 腳本將圖片總體積大幅瘦身 73%。 ai 全端原型與實作 技術訪客 / 企業主">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q14</span>
+              <span class="news-cat-badge">AI 全端原型與實作</span>
+              <span class="faq-audience-tag">受眾：技術訪客 / 企業主</span>
+              
+            </div>
+            <h2 class="faq-hub-q">你這個作品集網站本身的技術架構，如何體現 AI Agent 工作流與效能優化？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">採用<strong>「本地 PHP 8 + SQLite CMS → 純靜態 GitHub Pages 發布」</strong>架構，兼具動態編輯便利性與極高資安；同時整合自動化 WebP 壓縮（圖片瘦身 -73%、透明去背形象照僅 73 KB）、自動補齊 <code>width/height</code> 消除 CLS，以及自動化瀏覽器 RWD 實測驗證。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q15" data-cat="prototype" data-top10="0" data-search="用 ai agent 打造產品 mvp，從討論需求到產出可點擊互動原型大約需要多久？ 視功能複雜度而定：單一核心流程或工具型網頁原型通常 3–5 個工作天即可交付可實際操作、含基本資料存取的互動版本；若是包含後台管理、seo 內容矩陣與多語系的完整品牌網站，約 1–3 週即可完成上線與跨裝置驗證。 ai 全端原型與實作 新創創辦人 / pm">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q15</span>
+              <span class="news-cat-badge">AI 全端原型與實作</span>
+              <span class="faq-audience-tag">受眾：新創創辦人 / PM</span>
+              
+            </div>
+            <h2 class="faq-hub-q">用 AI Agent 打造產品 MVP，從討論需求到產出可點擊互動原型大約需要多久？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">一般單一核心工具或互動 MVP 約 <strong>3–5 天</strong>即可交出可實際點擊操作、具資料互動能力的原型；包含客製品牌視覺、輕量 CMS 與 SEO 架構的完整網站約 <strong>1–3 週</strong>即可上線驗證市場。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q16" data-cat="prototype" data-top10="0" data-search="用 ai 加速產出的前端程式碼與設計規範，正式工程團隊接手好維護嗎？ 好維護。因為我本身具備 html/css/js 基礎與 figma design tokens 觀念，會要求 ai agent 遵守語意化 css 變數、模組化元件切分與乾淨檔案結構，不堆疊凌亂的內聯樣式或無用套件，讓工程團隊可直接平滑銜接進正式專案。 ai 全端原型與實作 工程主管 / 前端團隊">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q16</span>
+              <span class="news-cat-badge">AI 全端原型與實作</span>
+              <span class="faq-audience-tag">受眾：工程主管 / 前端團隊</span>
+              
+            </div>
+            <h2 class="faq-hub-q">用 AI 加速產出的前端程式碼與設計規範，正式工程團隊接手好維護嗎？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">非常好銜接。交付前會確保程式碼遵循<strong>語意化 CSS 變數（Design Tokens）、模組化檔案分離與零冗餘套件</strong>，並保留清楚註解與 RWD 斷點規則，讓前端與後端工程師接手無痛。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q17" data-cat="prototype" data-top10="0" data-search="為什麼你會特別開發「本地端免費語音生成」與「聲閱電子書朗讀器」這類本地 ai 工具？ 許多使用者與企業面臨雲端 api 月費高昂、隱私外洩與離線無法使用的痛點。透過 ai agent 協作開發本地端執行工具，能驗證「零雲端月費、資料留在本地、同時維持精緻流暢 ui 體驗」的產品可行性，這也是我解決實務痛點的一貫思維。 ai 全端原型與實作 產品經理 / 內容創作者">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q17</span>
+              <span class="news-cat-badge">AI 全端原型與實作</span>
+              <span class="faq-audience-tag">受眾：產品經理 / 內容創作者</span>
+              
+            </div>
+            <h2 class="faq-hub-q">為什麼你會特別開發「本地端免費語音生成」與「聲閱電子書朗讀器」這類本地 AI 工具？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">針對雲端 API 訂閱成本高與資料隱私痛點，透過 AI Agent 實作本地端 TTS 語音與電子書朗讀應用，驗證<strong>「低成本、本地隱私安全、同時保有流暢 UI 體驗」</strong>的完整產品閉環。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q18" data-cat="prototype" data-top10="0" data-search="ai 寫好的網站或應用，如何確保手機版（rwd）與跨瀏覽器不會破版？ 我的工作流強制納入「自動化瀏覽器實機檢核」：每次改動後都會在 1440×900 桌機與 390×844 手機視口實測水平溢出檢查、導覽列防折行、圖片 http 200 載入、按鈕互動與零 console 錯誤，確保交付即為上線品質。 ai 全端原型與實作 企業主 / 營運窗口">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q18</span>
+              <span class="news-cat-badge">AI 全端原型與實作</span>
+              <span class="faq-audience-tag">受眾：企業主 / 營運窗口</span>
+              
+            </div>
+            <h2 class="faq-hub-q">AI 寫好的網站或應用，如何確保手機版（RWD）與跨瀏覽器不會破版？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">工作流內建<strong>桌機（1440×900）與手機（390×844）自動化瀏覽器實測</strong>，逐項檢查零水平溢出、零圖片破圖、零 Console 報錯與互動流程正常，確保交付品質穩定可靠。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q19" data-cat="ux_growth" data-top10="1" data-search="你的 ui/ux 與數位行銷背景，在 ai agent 專案中扮演什麼關鍵角色？ 這是避免「廉價 ai 感」的最大關鍵。許多純技術打造的 ai 應用或網頁介面混亂、沒有說服力；我的 9+ 年 ui/ux 設計系統與 meta/ga 商業轉換底蘊，能確保 ai 生成的介面符合人因直覺、視覺高級，且文案與結構直接對準點擊率與轉換率。 ui/ux 與行銷轉換加值 設計主管 / 產品團隊">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q19</span>
+              <span class="news-cat-badge">UI/UX 與行銷轉換加值</span>
+              <span class="faq-audience-tag">受眾：設計主管 / 產品團隊</span>
+              <span class="faq-top-badge">★ TOP 5 熱門必問</span>
+            </div>
+            <h2 class="faq-hub-q">你的 UI/UX 與數位行銷背景，在 AI Agent 專案中扮演什麼關鍵角色？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">這是我與純技術 AI 玩家最大的差異護城河：<strong>9+ 年 UI/UX 設計系統與 Meta/GA 轉換實戰</strong>，能作為 AI 產出的「體驗與商業品管閘門」，確保每個自動化生成的產品介面直覺、視覺高級、且能實際驅動轉換。可參考<a href="../index.html#work">過往 8 大實戰案例</a>。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q20" data-cat="ux_growth" data-top10="1" data-search="除了 ai 工作流本身，也能一併承接網站改版、seo/geo 內容矩陣或電商視覺優化嗎？ 完全可以。正因為結合了 ai 自動化管線與原本的 ui/ux、行銷轉換專長，我可以一站式交付「品牌網站＋自動靜態發布後台＋google e-e-a-t / geo 專文與 30 問知識庫＋webp 速度優化」，交付速度遠勝傳統接案流程。 ui/ux 與行銷轉換加值 企業主 / 品牌行銷">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q20</span>
+              <span class="news-cat-badge">UI/UX 與行銷轉換加值</span>
+              <span class="faq-audience-tag">受眾：企業主 / 品牌行銷</span>
+              <span class="faq-top-badge">★ TOP 9 熱門必問</span>
+            </div>
+            <h2 class="faq-hub-q">除了 AI 工作流本身，也能一併承接網站改版、SEO/GEO 內容矩陣或電商視覺優化嗎？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">完全可以！透過 AI 工作流搭配原本的 UI/UX 與行銷底蘊，可一站式高速交付<strong>品牌官網改版、靜態發布後台、Google E-E-A-T / GEO 內容矩陣、高轉換電商頁與 WebP 速度優化</strong>。詳見：<a href="../news/ai-marketing-cro-funnel-workflow.html">《AI 工作流重塑高轉換電商與數位行銷》</a>。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q21" data-cat="ux_growth" data-top10="0" data-search="在 ai 加速開發的時代，figma design system 還需要建嗎？你會怎麼搭配使用？ 依然需要，但角色從「手繪每張靜態頁」升級為「定義單一設計真理（design tokens 與核心元件規格）」。先用輕量 figma tokens 鎖定品牌色彩、字級與關鍵元件規則，再交由 ai coding agent 依此規範批量生成頁面，速度與一致性可以同時兼得。 ui/ux 與行銷轉換加值 pm / 工程師">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q21</span>
+              <span class="news-cat-badge">UI/UX 與行銷轉換加值</span>
+              <span class="faq-audience-tag">受眾：PM / 工程師</span>
+              
+            </div>
+            <h2 class="faq-hub-q">在 AI 加速開發的時代，Figma Design System 還需要建嗎？你會怎麼搭配使用？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">需要，但做法全面升級：不再手工重複畫數十張相似畫面，而是先在 Figma 確立<strong>語意化 Design Tokens 與核心元件規則</strong>，再讓 AI Agent 嚴格遵循該規範批量生成響應式程式碼，兼顧速度與系統一致性。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q22" data-cat="ux_growth" data-top10="0" data-search="過去的高單價電商（bowflex / recoil）與精品眼鏡行銷經驗，如何轉化為 ai 時代優勢？ 這些真實商戰讓我深刻理解高客單買家的猶豫點、信任證據佈局與廣告 a/b 測試邏輯。現在我把這套經驗封裝成 ai 銷售頁與廣告素材生成框架，讓 ai 產出的電商內容天生具備說服力，而不只是華麗空洞的形容詞。 ui/ux 與行銷轉換加值 電商品牌主 / 營運">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q22</span>
+              <span class="news-cat-badge">UI/UX 與行銷轉換加值</span>
+              <span class="faq-audience-tag">受眾：電商品牌主 / 營運</span>
+              
+            </div>
+            <h2 class="faq-hub-q">過去的高單價電商（Bowflex / Recoil）與精品眼鏡行銷經驗，如何轉化為 AI 時代優勢？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">過往操盤 <strong>Bowflex、Recoil 高單價長頁</strong>與 <strong>Meta/GA 廣告數據</strong>累積的消費心理學，已轉化為我的 AI 轉換文案與頁面對齊模板，讓 AI 生成的漏斗直接瞄準下單與諮詢率。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q23" data-cat="ux_growth" data-top10="0" data-search="如果有實體商品需要真實拍攝，也能結合商業攝影與 ai 後製／情境擴展嗎？ 可以。具備近 5 年高反光精品眼鏡（如 roav）棚拍控光與精修實戰，最推薦「真實商品棚拍保留本體細節 × ai 工作流高效生成多元季節情境與社群廣告尺寸」的混合模式，大幅壓低反覆搭景的拍攝預算。 ui/ux 與行銷轉換加值 精品品牌 / 行銷企劃">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q23</span>
+              <span class="news-cat-badge">UI/UX 與行銷轉換加值</span>
+              <span class="faq-audience-tag">受眾：精品品牌 / 行銷企劃</span>
+              
+            </div>
+            <h2 class="faq-hub-q">如果有實體商品需要真實拍攝，也能結合商業攝影與 AI 後製／情境擴展嗎？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">非常推薦採用<strong>「真實商品棚拍保真 × AI 情境延伸與多尺寸廣告生成」</strong>混合工作流，既確保商品本體 100% 精準零變形，又大幅節省反覆搭景與後製成本。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q24" data-cat="ux_growth" data-top10="0" data-search="對於多語系（中／英／越）與遊戲化留存產品，ai 工作流能帶來什麼效率突破？ 過往在跨國遊戲平台與 ginipad 教育科技累積了多語系介面與遊戲化簽到實戰。結合 ai 工作流後，從多語系文案在地化、字數膨脹版面測試到任務文案變體都能自動化處理，大幅縮短跨區域活動與功能上線的準備週期。 ui/ux 與行銷轉換加值 跨國團隊 / 遊戲與教育產品">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q24</span>
+              <span class="news-cat-badge">UI/UX 與行銷轉換加值</span>
+              <span class="faq-audience-tag">受眾：跨國團隊 / 遊戲與教育產品</span>
+              
+            </div>
+            <h2 class="faq-hub-q">對於多語系（中／英／越）與遊戲化留存產品，AI 工作流能帶來什麼效率突破？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">結合跨國遊戲平台（中／越語系）與 Ginipad 教育科技實戰，現在可用 AI 工作流自動化執行<strong>多語系在地化翻譯、字長爆版檢核與遊戲化任務文案迭代</strong>，加速跨國營運節奏。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q25" data-cat="collab_career" data-top10="1" data-search="目前開放哪些合作模式？ai 工作流全職職缺、企業導入顧問或專案外包都可以嗎？ 皆開放！包含 ai agent 應用工程／ai 工作流架構師／ai product builder 全職職缺、企業設計與行銷團隊的 ai 自動化導入顧問，以及高效率 mvp 原型與自動化網站建置專案，不限地區，全面支援遠端與跨區彈性協作。 企業合作與求職面試 hr / 獵頭 / 企業主">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q25</span>
+              <span class="news-cat-badge">企業合作與求職面試</span>
+              <span class="faq-audience-tag">受眾：HR / 獵頭 / 企業主</span>
+              <span class="faq-top-badge">★ TOP 4 熱門必問</span>
+            </div>
+            <h2 class="faq-hub-q">目前開放哪些合作模式？AI 工作流全職職缺、企業導入顧問或專案外包都可以嗎？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">全面開放！歡迎洽談 <strong>AI Agent 應用／AI 工作流架構師／AI Product Builder 全職職缺</strong>、<strong>企業團隊 AI 自動化導入顧問</strong>，以及 <strong>MVP 原型與高轉換 SEO 網站專案</strong>（不限地區，皆可遠端或跨區彈性配合）。歡迎直接前往<a href="../index.html#contact">首頁聯絡區</a>聯繫。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q26" data-cat="collab_career" data-top10="0" data-search="在帶領 8 人團隊與向高階主管提案上，你具備哪些跨部門推動經驗？ 曾擔任 8 人 ui/ux 專案組長統籌交付里程碑，並曾獨立撰寫策略教材向董事長與 8 位高階主管簡報數位行銷決策影響力。這份經驗讓我在推動企業 ai 轉型時，能同時跟工程師談技術邏輯、跟設計師談品質規範、也能跟老闆談商業 roi。 企業合作與求職面試 hr / 企業高階主管">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q26</span>
+              <span class="news-cat-badge">企業合作與求職面試</span>
+              <span class="faq-audience-tag">受眾：HR / 企業高階主管</span>
+              
+            </div>
+            <h2 class="faq-hub-q">在帶領 8 人團隊與向高階主管提案上，你具備哪些跨部門推動經驗？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">曾帶領 <strong>8 人跨職能設計團隊</strong>如期交付原型，亦曾獨立向<strong>董事長與 8 位高階主管</strong>簡報數位策略。推動 AI 工作流導入時，能成為串聯老闆商業目標、行銷團隊與工程開發的最佳橋樑。詳見<a href="../index.html#experience">完整經歷</a>。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q27" data-cat="collab_career" data-top10="0" data-search="如果安排面試，可以現場展示你的 ai agent 工作流與實際打造過的專案嗎？ 非常歡迎！面試時我可以直接現場演示（live demo）我如何編排 ai agent、即時維護這座 php+sqlite 靜態發布網站、以及展示聲閱電子書朗讀器、語音工具與過去 9+ 年的商業實戰案例，讓貴團隊直接看到真實的思考與執行過程。 企業合作與求職面試 hr / 用人主管">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q27</span>
+              <span class="news-cat-badge">企業合作與求職面試</span>
+              <span class="faq-audience-tag">受眾：HR / 用人主管</span>
+              
+            </div>
+            <h2 class="faq-hub-q">如果安排面試，可以現場展示你的 AI Agent 工作流與實際打造過的專案嗎？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">非常歡迎現場或線上 <strong>Live Demo</strong>！我可直接示範 AI Agent 工作流運作方式、本站靜態發布與 SEO 自動化管線，以及多款 AI 應用原型與過往商業實績，讓面試官眼見為憑。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q28" data-cat="collab_career" data-top10="0" data-search="ai 工作流顧問或自動化專案的費用與時程會怎麼評估？ 會依據導入範圍（例如單一內容／seo 自動化管線、客製化網站＋後台建置、或團隊工作流顧問與訓練）進行透明拆項報價與里程碑排期。由於運用 ai 加速執行，同樣品質下交付週期通常比傳統流程縮短一半以上。 企業合作與求職面試 企業主 / 採購窗口">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q28</span>
+              <span class="news-cat-badge">企業合作與求職面試</span>
+              <span class="faq-audience-tag">受眾：企業主 / 採購窗口</span>
+              
+            </div>
+            <h2 class="faq-hub-q">AI 工作流顧問或自動化專案的費用與時程會怎麼評估？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">依實際目標（單點自動化管線、MVP 原型開發、完整 SEO 網站建置或團隊 AI 顧問導入）進行<strong>透明拆項報價與階段里程碑規劃</strong>，並於專案初期先對齊具體可驗收的交付物。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q29" data-cat="collab_career" data-top10="0" data-search="聯絡洽談前，建議先準備哪些資訊能讓第一次對談就切中重點？ 若是企業導入或專案合作，建議簡述：目前最耗時的工作瓶頸、預期達成的商業目標與上線時程；若是全職面試邀約，歡迎附上職缺說明（jd）與團隊目前導入 ai 的階段，讓我能預先準備最對題的實戰案例與演示。 企業合作與求職面試 企業主 / hr">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q29</span>
+              <span class="news-cat-badge">企業合作與求職面試</span>
+              <span class="faq-audience-tag">受眾：企業主 / HR</span>
+              
+            </div>
+            <h2 class="faq-hub-q">聯絡洽談前，建議先準備哪些資訊能讓第一次對談就切中重點？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a"><strong>專案／顧問合作</strong>建議提供：目前最耗時的作業痛點、預期目標與時程；<strong>全職面試</strong>歡迎附上職缺說明（JD）與團隊對 AI 工作流的期待，讓我能在初談就提出具體落地建議。</div>
+          </div>
+        </div>
+      </article>
+      <article class="faq-hub-card" id="q30" data-cat="collab_career" data-top10="1" data-search="如何快速檢視完整履歷、討論 ai 導入需求或安排面試？ 可直接在本頁下載「林孝誠履歷表 pdf」與「精選作品集 pdf」，或點選頁首「聯絡合作」寄信至 a65756751@yahoo.com.tw（點擊信箱即自動複製）。歡迎提供您的團隊痛點或職缺說明（jd），通常於 24 小時內親自回覆。 企業合作與求職面試 hr / 企業主 / 所有訪客">
+        <button type="button" class="faq-hub-trigger" aria-expanded="false">
+          <div class="faq-hub-q-wrap">
+            <div class="faq-hub-meta">
+              <span class="faq-hub-num">Q30</span>
+              <span class="news-cat-badge">企業合作與求職面試</span>
+              <span class="faq-audience-tag">受眾：HR / 企業主 / 所有訪客</span>
+              <span class="faq-top-badge">★ TOP 10 熱門必問</span>
+            </div>
+            <h2 class="faq-hub-q">如何快速檢視完整履歷、討論 AI 導入需求或安排面試？</h2>
+          </div>
+          <span class="faq-hub-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-hub-body">
+          <div class="faq-hub-body-inner">
+            <div class="faq-hub-a">您可以直接下載 <a href="../assets/JerryLin_Resume.pdf" download>林孝誠履歷表 PDF ↗</a> 與 <a href="../assets/JerryLin_Portfolio.pdf" download>精選作品集 PDF ↗</a>，或寄信至 <a href="mailto:a65756751@yahoo.com.tw">a65756751@yahoo.com.tw</a> 洽談 AI 導入合作與面試邀約（一般於 24 小時內親自回覆）。也歡迎先逛逛<a href="../news/index.html">AI 工作流實戰專欄</a>！</div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <div class="faq-empty-state" id="faqEmptyState" hidden>
+      <p>找不到符合關鍵字的常見問題，您可以清除搜尋條件，或直接來信詢問！</p>
+      <button type="button" id="faqResetBtn" class="faq-action-btn">顯示全部 30 題</button>
+    </div>
+
+    <aside class="faq-cta-banner" aria-label="聯絡與履歷下載">
+      <div>
+        <div class="news-eyebrow" style="margin-bottom:8px;">STILL HAVE QUESTIONS? · 進一步聯繫</div>
+        <h2 class="faq-cta-title">沒找到您想問的細節？歡迎直接來信交流</h2>
+        <p class="faq-cta-desc">無論是 AI Agent 應用全職面試、企業自動化工作流顧問、高速 MVP 原型開發，或結合 UI/UX 與 SEO 的官網升級，皆歡迎直接來信交流。</p>
+      </div>
+      <div class="faq-cta-actions">
+        <a href="mailto:a65756751@yahoo.com.tw" class="news-pill-cta">寄送 Email 洽談 ↗</a>
+        <a href="../assets/JerryLin_Resume.pdf" download="林孝誠_JerryLin_履歷表.pdf" class="faq-action-btn">下載履歷 PDF ↗</a>
+        <a href="../news/index.html" class="faq-action-btn">閱讀最新消息專欄 →</a>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="news-footer">
+    <div class="news-footer-inner">
+      <span>© 2026 林孝誠 JERRY LIN · AI Agent 應用與自動化工作流架構師</span>
+      <div style="display:flex;gap:18px;flex-wrap:wrap;">
+        <a href="../index.html">返回作品集首頁</a>
+        <a href="../news/index.html">最新消息專欄</a>
+        <a href="index.html">常見問題 30 問</a>
+        <a href="mailto:a65756751@yahoo.com.tw">a65756751@yahoo.com.tw</a>
+      </div>
+    </div>
+    <div class="news-footer-watermark" aria-hidden="true">JERRY LIN</div>
+  </footer>
+
+  <script>
+    (function () {
+      const cards = Array.from(document.querySelectorAll('.faq-hub-card'));
+      const filterBtns = Array.from(document.querySelectorAll('#faqFilterBar .faq-filter-pill'));
+      const searchInput = document.getElementById('faqSearchInput');
+      const toggleAllBtn = document.getElementById('faqToggleAllBtn');
+      const countEl = document.getElementById('faqVisibleCount');
+      const emptyEl = document.getElementById('faqEmptyState');
+      const resetBtn = document.getElementById('faqResetBtn');
+
+      let activeCat = 'all';
+      let allExpanded = false;
+
+      cards.forEach((card) => {
+        const trigger = card.querySelector('.faq-hub-trigger');
+        if (!trigger) return;
+        trigger.addEventListener('click', () => {
+          const isOpen = card.classList.toggle('open');
+          trigger.setAttribute('aria-expanded', String(isOpen));
+        });
+      });
+
+      function applyFilter() {
+        const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        let visible = 0;
+
+        cards.forEach((card) => {
+          const catMatch =
+            activeCat === 'all' ||
+            (activeCat === 'top10' ? card.dataset.top10 === '1' : card.dataset.cat === activeCat);
+          const textMatch = !q || (card.dataset.search || '').indexOf(q) !== -1;
+          const show = catMatch && textMatch;
+          card.hidden = !show;
+          if (show) {
+            visible++;
+            if (q) {
+              card.classList.add('open');
+              const btn = card.querySelector('.faq-hub-trigger');
+              if (btn) btn.setAttribute('aria-expanded', 'true');
+            }
+          }
+        });
+
+        if (countEl) countEl.textContent = String(visible);
+        if (emptyEl) emptyEl.hidden = visible > 0;
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeCat = btn.dataset.cat || 'all';
+          filterBtns.forEach((b) => b.classList.toggle('active', b === btn));
+          applyFilter();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilter);
+      }
+
+      if (toggleAllBtn) {
+        toggleAllBtn.addEventListener('click', () => {
+          allExpanded = !allExpanded;
+          cards.forEach((card) => {
+            if (!card.hidden) {
+              card.classList.toggle('open', allExpanded);
+              const btn = card.querySelector('.faq-hub-trigger');
+              if (btn) btn.setAttribute('aria-expanded', String(allExpanded));
+            }
+          });
+          toggleAllBtn.textContent = allExpanded ? '全部收合' : '全部展開';
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', () => {
+          activeCat = 'all';
+          if (searchInput) searchInput.value = '';
+          filterBtns.forEach((b) => b.classList.toggle('active', b.dataset.cat === 'all'));
+          applyFilter();
+        });
+      }
+    })();
+  </script>
+  <script src="../chatbot.js?v=20261231032804" data-bot-root="../"></script>
+</body>
+</html>
