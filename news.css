@@ -978,3 +978,9 @@ a { color: inherit; text-decoration: none; }
 }
 
 .faq-hub-plus{display:grid!important;place-items:center!important;padding:0!important;line-height:1!important;text-align:center;transform-origin:center center}
+
+.faq-hub-plus,.exp-plus{position:relative!important;font-size:0!important;color:transparent!important}
+.faq-hub-plus::before,.faq-hub-plus::after,.exp-plus::before,.exp-plus::after{content:"";position:absolute;left:50%;top:50%;background:#fff;border-radius:2px;transform:translate(-50%,-50%)}
+.faq-hub-plus::before,.exp-plus::before{width:14px;height:2px}
+.faq-hub-plus::after,.exp-plus::after{width:2px;height:14px}
+.faq-hub-card.open .faq-hub-plus::before,.faq-hub-card.open .faq-hub-plus::after{background:var(--accent)}
