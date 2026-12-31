@@ -609,7 +609,7 @@
           <span class="case-client">${d.client}</span>
           <span class="case-cat">${numStr} / ${d.catLabel}</span>
         </div>
-        <div class="case-frame" data-gl-media data-sound-cloth="true" role="button" tabindex="0" aria-label="${d.title}">
+        <div class="case-frame" role="button" tabindex="0" aria-label="${d.title}">
           <img src="${work.images[0]}" alt="${d.title}" width="1280" height="905" decoding="async" loading="lazy" />
           <span class="glass-pill compact case-view-pill" data-magnetic>
             <span>${t('viewCase')}</span>
@@ -643,9 +643,6 @@
     });
 
     bindInteractiveSurfaces(grid);
-    if (window.ImageWarpEngine) {
-      window.ImageWarpEngine.syncDom();
-    }
   }
 
   function renderVideos() {
@@ -1338,12 +1335,6 @@
   if (typeof window.initOrchestratedWebGL === 'function') {
     window.initOrchestratedWebGL();
   }
-  if (window.ImageWarpEngine) {
-    window.ImageWarpEngine.init();
-  }
   bindInteractiveSurfaces(document);
   applyLanguage();
-  if (window.ImageWarpEngine) {
-    window.ImageWarpEngine.syncDom();
-  }
 })();

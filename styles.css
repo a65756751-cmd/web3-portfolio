@@ -3900,3 +3900,11 @@ main {
     display: none;
   }
 }
+
+/* 精選專案：與AI影音作品相同卡片排版，無扭曲特效 */
+.cases-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:stretch}
+.case-card{grid-column:auto!important;margin-top:0!important;border-radius:20px;overflow:hidden;background:#101013;border:1px solid rgba(255,255,255,.09);padding:18px;gap:14px;transition:transform .45s var(--ease-joris),border-color .3s ease,box-shadow .4s ease}
+.case-card:hover{transform:translateY(-4px);border-color:rgba(255,102,36,.46);box-shadow:0 26px 64px rgba(0,0,0,.65)}
+.case-frame{aspect-ratio:16/9!important;border-radius:14px;overflow:hidden;transform:none!important}
+.case-frame img{width:100%;height:100%;object-fit:cover;transform:none!important}
+@media(max-width:767px){.cases-grid{grid-template-columns:1fr}}
