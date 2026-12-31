@@ -3926,15 +3926,3 @@ main {
 @media(max-width:1023px),(prefers-reduced-motion:reduce){body::before,body::after{display:none}}
 
 
-/* 亮橘流體蝴蝶：桌機，手機關閉 */
-.orange-butterfly{display:none}
-@media(min-width:1024px){
- .orange-butterfly{display:block;position:fixed;right:6vw;top:24vh;width:220px;height:170px;z-index:1;pointer-events:none;filter:drop-shadow(0 0 28px rgba(255,102,36,.65));animation:butterflyDrift 9s ease-in-out infinite alternate}
- .orange-butterfly span{position:absolute;top:18px;width:112px;height:132px;background:radial-gradient(ellipse at 70% 35%,rgba(255,255,255,.95),rgba(255,170,90,.9) 24%,rgba(255,102,36,.82) 52%,rgba(180,45,0,.35) 82%,transparent 86%);border-radius:78% 22% 70% 30%/62% 34% 66% 38%;mix-blend-mode:screen;transform-origin:100% 55%;animation:wingLeft 2.8s ease-in-out infinite alternate}
- .orange-butterfly span:last-child{right:0;transform-origin:0 55%;border-radius:22% 78% 30% 70%/34% 62% 38% 66%;animation-name:wingRight}
- .orange-butterfly::after{content:'';position:absolute;left:50%;top:34px;width:7px;height:104px;margin-left:-3px;border-radius:999px;background:linear-gradient(#fff,#ff6624,#7c1d00);box-shadow:0 0 18px rgba(255,102,36,.9)}
- @keyframes wingLeft{from{transform:rotateY(18deg) rotate(-7deg) scaleX(.82)}to{transform:rotateY(-28deg) rotate(5deg) scaleX(1.05)}}
- @keyframes wingRight{from{transform:rotateY(-18deg) rotate(7deg) scaleX(.82)}to{transform:rotateY(28deg) rotate(-5deg) scaleX(1.05)}}
- @keyframes butterflyDrift{from{transform:translate3d(0,-16px,0) rotate(-3deg)}to{transform:translate3d(-34px,28px,0) rotate(4deg)}}
-}
-@media(prefers-reduced-motion:reduce){.orange-butterfly{display:none}}
