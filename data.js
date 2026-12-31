@@ -804,7 +804,7 @@ window.PORTFOLIO_DATA = {
         "id": "bio-shadow",
         "category": "ai",
         "images": [
-                "assets/works/bio-shadow-1.webp"
+                "assets/works/bio-shadow-1.webp?v=20261231"
         ],
         "layout": {
                 "colStart": 1,
@@ -865,7 +865,7 @@ window.PORTFOLIO_DATA = {
         "id": "pixel-survivor",
         "category": "ai",
         "images": [
-                "assets/works/pixel-survivor-1.webp"
+                "assets/works/pixel-survivor-1.webp?v=20261231"
         ],
         "layout": {
                 "colStart": 1,
