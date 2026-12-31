@@ -3930,3 +3930,5 @@ main {
 
 .case-frame img{object-position:center center}
 .case-meta .glass-pill{justify-content:center;text-align:center}
+
+.exp-plus{display:grid!important;place-items:center!important;padding:0!important;line-height:1!important;text-align:center;transform-origin:center center}
