@@ -1,0 +1,40 @@
+name: Update pixel survivor cover
+on:
+  push:
+    paths: ['.github/workflows/update-pixel-cover.yml']
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Capture title screen and commit
+        run: |
+          npm i -D playwright-core >/dev/null 2>&1
+          npx playwright install --with-deps chromium >/dev/null 2>&1
+          sudo apt-get install -y webp >/dev/null 2>&1
+          cat > cap.mjs <<'EOF'
+          import { chromium } from 'playwright-core';
+          const b = await chromium.launch();
+          const p = await b.newPage({ viewport: { width: 1600, height: 900 } });
+          await p.goto('https://a65756751-cmd.github.io/pixel-survivor/', { waitUntil: 'load', timeout: 60000 });
+          await p.waitForTimeout(3500);
+          await p.screenshot({ path: '/tmp/cover.png' });
+          await b.close();
+          EOF
+          node cap.mjs
+          cwebp -q 85 /tmp/cover.png -o assets/works/pixel-survivor-1.webp
+          file assets/works/pixel-survivor-1.webp
+          ls -l assets/works/pixel-survivor-1.webp
+          sed -i 's#pixel-survivor-1.webp?v=20261231"#pixel-survivor-1.webp?v=20261231b"#' data.js
+          grep -n 'pixel-survivor-1' data.js
+          git rm .github/workflows/update-pixel-cover.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/works/pixel-survivor-1.webp data.js
+          git commit -m 'Use Pixel Survivor title screen as card cover'
+          git push
