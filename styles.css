@@ -3924,3 +3924,12 @@ main {
  @keyframes fluidRight{from{transform:translate3d(0,6vh,0) rotate(4deg) scale(1.08)}to{transform:translate3d(-4vw,-5vh,0) rotate(-5deg) scale(1)}}
 }
 @media(max-width:1023px),(prefers-reduced-motion:reduce){body::before,body::after{display:none}}
+
+/* 虹彩折射球：桌機左右，手機關閉 */
+@media(min-width:1024px){
+ html::before,html::after{content:'';position:fixed;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.95),rgba(125,211,252,.55) 18%,rgba(255,102,36,.45) 42%,rgba(168,85,247,.28) 62%,rgba(0,0,0,.08) 78%,transparent 82%);box-shadow:inset -28px -34px 60px rgba(0,0,0,.55),inset 18px 18px 42px rgba(255,255,255,.35),0 0 90px rgba(255,102,36,.28);mix-blend-mode:screen}
+ html::before{width:300px;height:300px;right:3vw;top:18vh;animation:sphereFloat 11s ease-in-out infinite alternate}
+ html::after{width:170px;height:170px;left:3vw;bottom:14vh;animation:sphereFloat 13s ease-in-out infinite alternate-reverse}
+ @keyframes sphereFloat{from{transform:translateY(-18px) rotate(-3deg)}to{transform:translateY(24px) rotate(4deg)}}
+}
+@media(max-width:1023px),(prefers-reduced-motion:reduce){html::before,html::after{display:none}}
