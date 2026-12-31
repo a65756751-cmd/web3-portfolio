@@ -54,26 +54,15 @@
           this.master.gain.value = 0.0001;
           this.master.connect(this.ctx.destination);
 
-          // Subtle nocturnal ambient pad (two detuned low sine oscillators through lowpass)
-          const filter = this.ctx.createBiquadFilter();
-          filter.type = 'lowpass';
-          filter.frequency.value = 260;
-
-          this.droneGain = this.ctx.createGain();
-          this.droneGain.gain.value = 0.06;
-          filter.connect(this.droneGain);
-          this.droneGain.connect(this.master);
-
-          const osc1 = this.ctx.createOscillator();
-          const osc2 = this.ctx.createOscillator();
-          osc1.type = 'sine';
-          osc2.type = 'triangle';
-          osc1.frequency.value = 65.41; // C2
-          osc2.frequency.value = 98.0;  // G2
-          osc1.connect(filter);
-          osc2.connect(filter);
-          osc1.start();
-          osc2.start();
+          // Warm cinematic ambient loop matching dark fiery-orange editorial design
+          this.musicGain=this.ctx.createGain(); this.musicGain.gain.value=.16; this.musicGain.connect(this.master);
+          const delay=this.ctx.createDelay(); delay.delayTime.value=.38; const fb=this.ctx.createGain(); fb.gain.value=.28; const wet=this.ctx.createGain(); wet.gain.value=.18;
+          delay.connect(fb); fb.connect(delay); delay.connect(wet); wet.connect(this.musicGain); this.musicDelay=delay;
+          const chords=[[110,164.81,261.63,329.63],[87.31,174.61,220,349.23],[130.81,196,261.63,392],[98,146.83,246.94,293.66]];
+          let step=0;
+          const note=(f,t,d,type,g)=>{const o=this.ctx.createOscillator(),gn=this.ctx.createGain(),fl=this.ctx.createBiquadFilter();o.type=type;o.frequency.value=f;fl.type='lowpass';fl.frequency.value=1400;gn.gain.setValueAtTime(.0001,t);gn.gain.exponentialRampToValueAtTime(g,t+.04);gn.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(fl);fl.connect(gn);gn.connect(this.musicGain);gn.connect(this.musicDelay);o.start(t);o.stop(t+d+.05)};
+          const bar=()=>{if(!this.ctx)return;const t=this.ctx.currentTime+.05,ch=chords[step%4];ch.forEach(f=>note(f,t,3.8,'triangle',.035));[0,1,2,3,2,1,2,3].forEach((i,j)=>note(ch[i]*2,t+j*.46,.7,'sine',.018));note(ch[0]/2,t,1.8,'sine',.05);note(ch[0]/2,t+1.84,1.8,'sine',.04);step++};
+          bar(); this.musicTimer=setInterval(bar,3680);
         }
         if (this.ctx.state === 'suspended') this.ctx.resume();
         this.enabled = true;
