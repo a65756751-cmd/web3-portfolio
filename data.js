@@ -821,7 +821,7 @@ window.PORTFOLIO_DATA = {
                 "catLabel": "AI 遊戲作品",
                 "client": "BIO-SHADOW · WEB GAME",
                 "title": "BIO-SHADOW 絕命古堡 — 低面數第三人稱生存恐怖遊戲",
-                "summary": "AI 打造的瀏覽器生存恐怖遊戲：1998年深夜受困古堡與地下實驗室，有限彈藥、綠草藥與手電筒，探索、戰鬥、解開三枚紋章逃出。WASD移動、滑鼠瞄準射擊，點下方連結直接遊玩。",
+                "summary": "AI 打造的瀏覽器生存恐怖遊戲：1998年深夜受困古堡與地下實驗室，有限彈藥、綠草藥與手電筒，探索、戰鬥、解開三枚紋章逃出。WASD移動、滑鼠瞄準射擊，點下方連結直接遊玩。推薦使用PC遊玩。",
                 "tags": [
                         "AI 遊戲",
                         "生存恐怖",
@@ -882,7 +882,7 @@ window.PORTFOLIO_DATA = {
                 "catLabel": "AI 遊戲作品",
                 "client": "PIXEL SURVIVOR · WEB GAME",
                 "title": "暗夜點陣倖存者 — AI 打造的像素生存遊戲",
-                "summary": "以 AI Agent 工作流打造的網頁像素生存遊戲：WASD／方向鍵移動、滑鼠與觸控搖桿操作、自動攻擊，冰／火／風技能與寶箱探索。點下方連結即可直接遊玩。",
+                "summary": "以 AI Agent 工作流打造的網頁像素生存遊戲：WASD／方向鍵移動、滑鼠與觸控搖桿操作、自動攻擊，冰／火／風技能與寶箱探索。點下方連結即可直接遊玩。推薦使用PC遊玩。",
                 "tags": [
                         "AI 遊戲",
                         "HTML5",
